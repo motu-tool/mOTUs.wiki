@@ -44,9 +44,6 @@ motus profile -m mgc_read_count > taxonomy.txt
   * **-o** *(FILE)*, output file name, if you don't provide any file than it will print in *stdout*. This two calls produce the same result:
 ```
 motus profile -s sample.fq > taxonomy.txt
-```
-and
-```
 motus profile -s sample.fq -o taxonomy.txt
 ```
   * **-e**, profile only reference species (refOTUs).
