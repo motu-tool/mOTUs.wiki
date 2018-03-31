@@ -1,0 +1,76 @@
+The result that you obtain from ```motus profile``` or ```motus calc_motu``` is a profile with three headers that start with ```#```. After these three lines you have the taxa id/name and read count values.
+
+When you profile at the mOTU level, you get 3 tab-separated columns: mOTU_id, NCBI_consensus_name, sample_id. For example, the result of ```motus profile -s test.fq -n test1``` is:
+```
+# git tag version 0.4 |  motus version 0.4 | map_tax 0.4 | gene database: nr0.4 | calc_mgc 0.4 -y insert.scaled_counts  | calc_motu 0.4 -k mOTU -g 3 | taxonomy: refOTU_0.4 metaOTU_0.4
+# call: python /bin/mOTUs_v2/motus profile -s test.fq -n test1
+#mOTU	consensus_name	test1
+refOTU_v2_0001	Kandleria vitulina	129
+refOTU_v2_0002	Methyloversatilis universalis	4
+refOTU_v2_0003	Megasphaera genomosp. type_1 [C]	0
+```
+
+You can easily remove the first two rows with:
+```bash
+tail -n+3 taxonomic_profiling.txt
+```
+
+## Print the result as relative abundance
+
+As default we print the number of reads that map to every mOTU. With ```-w``` is possible to print the result as relative abundance. For example, the result of ```motus profile -s test.fq -n test2 -w``` is:
+```
+# git tag version 0.4 |  motus version 0.4 | map_tax 0.4 | gene database: nr0.4 | calc_mgc 0.4 -y insert.scaled_counts  | calc_motu 0.4 -k mOTU -g 3 -w | taxonomy: refOTU_0.4 metaOTU_0.4
+# call: python /bin/mOTUs_v2/motus profile -s test.fq -n test2 -w
+#mOTU	consensus_name	test2
+refOTU_v2_0001	Kandleria vitulina	0.0258
+refOTU_v2_0002	Methyloversatilis universalis	0.0008
+refOTU_v2_0003	Megasphaera genomosp. type_1 [C]	0
+```
+
+
+## Change the taxonomy level
+
+With ```-k``` is possible to change the taxonomy level. For example, the result of ```motus profile -s test.fq -n test3 -k class``` is:
+```
+# git tag version 0.4 |  motus version 0.4 | map_tax 0.4 | gene database: nr0.4 | calc_mgc 0.4 -y insert.scaled_counts  | calc_motu 0.4 -k class -g 3 | taxonomy: refOTU_0.4 metaOTU_0.4
+# call: python /bin/mOTUs_v2/motus profile -s test.fq -n test3 -k class
+#consensus_name	test3
+Mamiellophyceae	458
+Chthonomonadetes	3
+Cyanobacteria	0
+```
+
+Note that now there are only two columns (consensus names and values).
+
+## Add the NCBI taxonomy id
+
+With ```-p``` you add the NCBI taxonomy id to the profile. Hence you will have 4 columns when profiling at the level of the mOTUs, and three otherwise. For example, the result of ```motus profile -s test.fq -n test4 -p``` is:
+```
+# git tag version 0.4 |  motus version 0.4 | map_tax 0.4 | gene database: nr0.4 | calc_mgc 0.4 -y insert.scaled_counts  | calc_motu 0.4 -k mOTU -g 3 -p | taxonomy: refOTU_0.4 metaOTU_0.4
+# call: python /bin/mOTUs_v2/motus profile -s test.fq -n test4 -p
+#mOTU	consensus_name	NCBI_tax_id	test4
+refOTU_v2_0001	Kandleria vitulina	1630	129
+refOTU_v2_0002	Methyloversatilis universalis	378211	4
+refOTU_v2_0003	Megasphaera genomosp. type_1 [C]	699192	0
+```
+
+## Print the full rank taxonomy
+With -q you can print the full rank taxonomy (up to the one selected with ```-k```). For example, the result of ```motus profile -s test.fq -n test5 -k class -q``` is:
+```
+# git tag version 0.4 |  motus version 0.4 | map_tax 0.4 | gene database: nr0.4 | calc_mgc 0.4 -y insert.scaled_counts  | calc_motu 0.4 -k class -g 3 -q | taxonomy: refOTU_0.4 metaOTU_0.4
+# call: python /bin/mOTUs_v2/motus profile -s test.fq -n test5 -k class -q
+#consensus_name	test5
+k__Archaea|p__Nanoarchaeota|c__Nanoarchaeota class incertae sedis	36
+k__Archaea|p__Crenarchaeota|c__Thermoprotei	1278
+k__Archaea|p__Crenarchaeota|c__Crenarchaeota class incertae sedis [YNPFFA]	0
+```
+
+If you add ```-p``` you will get the full rank of NCBI taxonomy ids. Calling ```motus profile -s test.fq -n test6 -k class -q -p``` will produce:
+```
+# git tag version 0.4 |  motus version 0.4 | map_tax 0.4 | gene database: nr0.4 | calc_mgc 0.4 -y insert.scaled_counts  | calc_motu 0.4 -k class -g 3 -q -p | taxonomy: refOTU_0.4 metaOTU_0.4
+# call: python /bin/mOTUs_v2/motus profile -s test.fq -n test6 -k class -q -p
+#consensus_name	NCBI_tax_id	test6
+k__Archaea|p__Nanoarchaeota|c__Nanoarchaeota class incertae sedis	2157|192989|NA	36
+k__Archaea|p__Crenarchaeota|c__Thermoprotei	2157|28889|183924	1278
+k__Archaea|p__Crenarchaeota|c__Crenarchaeota class incertae sedis [YNPFFA]	2157|28889|NA	0
+```
