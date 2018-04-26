@@ -8,8 +8,9 @@ The mOTUs profiler is a computational tool that estimates relative abundance of 
 ### Installation
 Look at [Installation wiki](https://github.com/motu-tool/mOTUs_v2/wiki/Installation) for more information.
 
-### Metagenomic profiling
-========
+Taxonomic profiling
+--------
+
 Type `motus` for more information on the software.
 
 To execute the motus profiler you need to call `motus <command> [options]`. The possible values for *command* are: 
@@ -23,4 +24,11 @@ To execute the motus profiler you need to call `motus <command> [options]`. The 
 #### Usage
  *  [The resulting profile](https://github.com/motu-tool/mOTUs_v2/wiki/The-resulting-profile)
 
-### SNV calling
+
+
+SNV calling
+--------
+
+To execute the motus profiler you need to call `motus <command> [options]`. The possible values for *command* are: 
+ *  [map_snv](https://github.com/motu-tool/mOTUs_v2/wiki/Map_snv), map reads to the marker gene database, and produce a BAM file suitable for metaSNV;
+ *  [snv_call](https://github.com/motu-tool/mOTUs_v2/wiki/Snv_call), SNV calling using metaSNV;
