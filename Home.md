@@ -8,7 +8,7 @@ The mOTUs profiler is a computational tool that estimates relative abundance of 
 ### Installation
 Look at [Installation wiki](https://github.com/motu-tool/mOTUs_v2/wiki/Installation) for more information.
 
-### Manual
+### Metagenomic profiling
 Type `motus` for more information on the software.
 
 To execute the motus profiler you need to call `motus <command> [options]`. The possible values for *command* are: 
@@ -19,5 +19,7 @@ To execute the motus profiler you need to call `motus <command> [options]`. The 
  *  [merge](https://github.com/motu-tool/mOTUs_v2/wiki/Merge), append different profiles to create a table.
 
 
-### Usage
+#### Usage
  *  [The resulting profile](https://github.com/motu-tool/mOTUs_v2/wiki/The-resulting-profile)
+
+### SNV calling
