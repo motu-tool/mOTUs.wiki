@@ -9,6 +9,7 @@ The mOTUs profiler is a computational tool that estimates relative abundance of 
 Look at [Installation wiki](https://github.com/motu-tool/mOTUs_v2/wiki/Installation) for more information.
 
 ### Metagenomic profiling
+========
 Type `motus` for more information on the software.
 
 To execute the motus profiler you need to call `motus <command> [options]`. The possible values for *command* are: 
