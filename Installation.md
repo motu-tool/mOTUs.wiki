@@ -14,4 +14,30 @@ There are four steps:
 3. Remove the ZIP archive.
 4. Create a file with the motus tool version information
 
-Finally, it is recommended to add the git repository to the system path.
+It is recommended to add the git repository to the system path.
+
+You can run `test.py` to check the motus installation and pre-requisites:
+```bash
+python mOTUs_v2/test.py 
+```
+
+The expected result for no errors is:
+```bash
+ ------------------------------------------------------------------------------
+|                               TEST MOTUS TOOL                                |
+ ------------------------------------------------------------------------------
+
+1-- ran setup.py: done
+
+2-- Tools and versions:
+- python:    correct
+- bwa:       correct
+- samtools:  correct
+- metaSNV:   correct
+
+3-- Taxonomy profiling test:
+- Run motus (-v 1, only error messages):
+- end motus call
+
+Check resulting profile: correct
+```
