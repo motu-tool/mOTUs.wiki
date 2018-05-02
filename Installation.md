@@ -21,7 +21,7 @@ You can run `test.py` to check the motus installation and pre-requisites:
 python mOTUs_v2/test.py 
 ```
 
-The expected result for no errors is:
+The expected result is:
 ```
  ------------------------------------------------------------------------------
 |                               TEST MOTUS TOOL                                |
