@@ -42,6 +42,9 @@ The expected result is:
 Check resulting profile: correct
 ```
 
+Install dependencies with conda
+--------------
+
 If you have [conda](https://conda.io/docs/), you can install the dependencies and create an enviroment:
 ```bash
 cd mOTUs_v2/env
