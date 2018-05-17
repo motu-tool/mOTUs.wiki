@@ -11,3 +11,8 @@ Type `motus snv_call` to print the *snv_call* options.
   * **-t** *(DIR)*, Number of threads. Default=1.
   * **-o** *(DIR)*, Output directory. Will fail if already exists. [Mandatory]
   * **-v** *(INT)*, verbose level: 1=error, 2=warning, 3=message, 4+=debugging. The default value is 3.
+
+**OUTPUT:**
+  * coverage information for each mOTU, both horizontal (cov.tab file) and vertical (perc.tab file) (output directory)
+  * per mOTU filtered allele frequencies of identified SNVs across samples (filtered folder)
+  * per mOTU genetic distances between samples, both Manhattan (mann.dist files) and major allele (allele.dist files) (distance folder).
