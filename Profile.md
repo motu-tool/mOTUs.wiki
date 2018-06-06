@@ -54,6 +54,6 @@ motus profile -s sample.fq -o taxonomy.txt
   * **-t** *(INT)*, number of threads to use when running bwa. It is suggested to use multiple threads, so that *bwa* will run faster.
   * **-v** *(INT)*, verbose level: 1=error, 2=warning, 3=message, 4+=debugging. The default value is 3.
   * **-y** *(STR)*, type of read counts that we use. Possible values: [base.coverage, insert.raw_counts, insert.scaled_counts].
-  * **-w**, print result as relative abundance instead of read counts.
+  * **-c**, print result as counts instead of relative abundances.
   * **-p**, print the NCBI id.
   * **-l**, minimum length of alignment for the reads (number of nucleotides). Default value is 75.
