@@ -1,13 +1,13 @@
 The result that you obtain from ```motus profile``` or ```motus calc_motu``` is a profile with three headers that start with ```#```. After these three lines you have the taxa id/name and read count values.
 
-When you profile at the mOTU level, you get 3 tab-separated columns: mOTU_id, NCBI_consensus_name, sample_id. For example, the result of ```motus profile -s test.fq -n test1``` is:
+When you profile at the mOTU level, you get 2 tab-separated columns: FIrst NCBI_consensus_name[mOTUs_id] and second the relative abundance value. For example, the result of ```motus profile -s test1_single.fastq -n test1``` is:
 ```
-# git tag version 0.4 |  motus version 0.4 | map_tax 0.4 | gene database: nr0.4 | calc_mgc 0.4 -y insert.scaled_counts  | calc_motu 0.4 -k mOTU -g 3 | taxonomy: refOTU_0.4 metaOTU_0.4
-# call: python /bin/mOTUs_v2/motus profile -s test.fq -n test1
-#mOTU	consensus_name	test1
-refOTU_v2_0001	Kandleria vitulina	129
-refOTU_v2_0002	Methyloversatilis universalis	4
-refOTU_v2_0003	Megasphaera genomosp. type_1 [C]	0
+# git tag version 2.0.0 |  motus version 2.0.0 | map_tax 2.0.0 | gene database: nr2.0.0 | calc_mgc 2.0.0 -y insert.scaled_counts -l 75 | calc_motu 2.0.0 -k mOTU -g 3 | taxonomy: ref_mOTU_2.0.0 meta_mOTU_2.0.0
+# call: python mOTUs_v2/motus profile -s test1_single.fastq -n test1
+#consensus_taxonomy	test1
+Kandleria vitulina [ref_mOTU_v2_0001]	0.0688211617
+Methyloversatilis universalis [ref_mOTU_v2_0002]	0.0000000000
+Megasphaera genomosp. [ref_mOTU_v2_0003]	0.0234955832
 ```
 
 You can easily remove the first two rows with:
