@@ -30,14 +30,14 @@ Megasphaera genomosp. [ref_mOTU_v2_0003]	12
 
 ## Change the taxonomy level
 
-With ```-k``` is possible to change the taxonomy level. For example, the result of ```motus profile -s test.fq -n test3 -k class``` is:
+With ```-k``` is possible to change the taxonomy level. For example, the result of ```motus profile -s test1_single.fastq -n test3 -k class``` is:
 ```
-# git tag version 0.4 |  motus version 0.4 | map_tax 0.4 | gene database: nr0.4 | calc_mgc 0.4 -y insert.scaled_counts  | calc_motu 0.4 -k class -g 3 | taxonomy: refOTU_0.4 metaOTU_0.4
-# call: python /bin/mOTUs_v2/motus profile -s test.fq -n test3 -k class
-#consensus_name	test3
-Mamiellophyceae	458
-Chthonomonadetes	3
-Cyanobacteria	0
+# git tag version 2.0.0 |  motus version 2.0.0 | map_tax 2.0.0 | gene database: nr2.0.0 | calc_mgc 2.0.0 -y insert.scaled_counts -l 75 | calc_motu 2.0.0 -k class -g 3 | taxonomy: ref_mOTU_2.0.0 meta_mOTU_2.0.0
+# call: python mOTUs_v2/motus profile -s test1_single.fastq -n test3 -k class
+#consensus_taxonomy	test3
+Mamiellophyceae	0.0000000000
+Chthonomonadetes	0.0557659685
+Cyanobacteria	0.0090374928
 ```
 
 Note that now there are only two columns (consensus names and values).
