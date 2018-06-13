@@ -40,8 +40,6 @@ Chthonomonadetes	0.0557659685
 Cyanobacteria	0.0090374928
 ```
 
-Note that now there are only two columns (consensus names and values).
-
 ## Add the NCBI taxonomy id ```[-p]```
 
 With ```-p``` you add the NCBI taxonomy id to the profile. Hence you will have 3 columns when profiling at the level of the mOTUs, and two otherwise. For example, the result of ```motus profile -s test1_single.fastq -n test4 -p``` is:
