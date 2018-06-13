@@ -75,8 +75,8 @@ k__Archaea|p__Crenarchaeota|c__Thermoprotei	2157|28889|183924	0.0005106200
 k__Archaea|p__Crenarchaeota|c__Crenarchaeota class incertae sedis [YNPFFA]	2157|28889|NA	0.0000000000
 ```
 
-## BIOM format
-
+## BIOM format [-B]
+You can print the result in [BIOM format version 1.0](http://biom-format.org/) with ```-B```. Calling ```motus profile -s test1_single.fastq -n test7 -B``` will produce a [JSON file](http://biom-format.org/documentation/format_versions/biom-1.0.html):
 ```
 {
     "id": "test7",
