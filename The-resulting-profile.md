@@ -74,3 +74,20 @@ k__Archaea|p__Nanoarchaeota|c__Nanoarchaeota class incertae sedis	2157|192989|NA
 k__Archaea|p__Crenarchaeota|c__Thermoprotei	2157|28889|183924	0.0005106200
 k__Archaea|p__Crenarchaeota|c__Crenarchaeota class incertae sedis [YNPFFA]	2157|28889|NA	0.0000000000
 ```
+
+## BIOM format
+
+```
+{
+    "id": "test7",
+    "format": "Biological Observation Matrix 1.0.0",
+    "format_url": "http://biom-format.org",
+    "type": "OTU table",
+    "generated_by": "motus v2.0.0",
+    "date": "2018-06-13T14:55:00",
+    "rows":[
+            {"id":"ref_mOTU_v2_0001", "metadata":{"name":"Kandleria vitulina",
+                                       "NCBI_id":"1630"}},
+            {"id":"ref_mOTU_v2_0002", "metadata":{"name":"Methyloversatilis universalis",
+                                       "NCBI_id":"378211"}},
+```
