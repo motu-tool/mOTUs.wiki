@@ -101,4 +101,6 @@ ref_mOTU_v2_0033	Streptococcus mitis	0.0304056010
 ref_mOTU_v2_0034	Escherichia albertii	0.0000394910
 ref_mOTU_v2_0035	Escherichia sp. [C KTE11/KTE52/KTE96/KTE159/TW09308]	0.0037182409
 ```
-Note that now we have 3 columns. The second column is the full name of the species. The result for mOTUs 35 without ```-u``` is ```Escherichia sp. [ref_mOTU_v2_0035]	0.0037182409```. This is due to the fact that in NCBI there are five different _Escherichia sp._ genomes and with our tool we classify them as same species.
+Note that now we have 3 columns. The second column is the full name of the species. The result for mOTUs 35 without 
+```-u``` is ```Escherichia sp. [ref_mOTU_v2_0035]	0.0037182409```
+This is due to the fact that in NCBI there are five different _Escherichia sp._ genomes and with our tool we classify them as same species.
