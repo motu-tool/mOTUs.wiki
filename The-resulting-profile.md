@@ -91,7 +91,7 @@ You can print the result in [BIOM format version 1.0](http://biom-format.org/) w
 ```
 
 ## Print full name for the species ```[-u]```
-With ```-u``` is possible to print the full name of the mOTUs. For example, the result of ```motus profile -s test1_single.fastq -n test8 -p``` is:
+With ```-u``` is possible to print the full name of the mOTUs. For example, the result of ```motus profile -s test1_single.fastq -n test8 -u``` is:
 ```
 # git tag version 2.0.0 |  motus version 2.0.0 | map_tax 2.0.0 | gene database: nr2.0.0 | calc_mgc 2.0.0 -y insert.scaled_counts -l 75 | calc_motu 2.0.0 -k mOTU -g 3 -u | taxonomy: ref_mOTU_2.0.0 meta_mOTU_2.0.0
 # call: python mOTUs_v2/motus profile -s test1_single.fastq -n test8 -u
