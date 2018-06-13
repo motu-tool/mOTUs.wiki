@@ -105,4 +105,4 @@ Note that now we have 3 columns. The second column is the full name of the speci
 ```
 Escherichia sp. [ref_mOTU_v2_0035]	0.0037182409
 ```
-This is due to the fact that in NCBI there are five different _Escherichia sp._ genomes and with our tool we classify them as same species.
+This is due to the fact that in NCBI there are five different _Escherichia sp._ genomes and with our tool we classify them as genomes from the same species.
