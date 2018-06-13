@@ -122,8 +122,8 @@ In NCBI these five genomes (KTE11/KTE52/KTE96/KTE159/TW09308) are classified as 
 With ```-e``` is possible to print only the ref_mOTUs, all the meta_mOTUs will be added to -1. For example, the result of ```motus profile -s test1_single.fastq -n test9 -e``` is:
 ```
 # git tag version 2.0.0 |  motus version 2.0.0 | map_tax 2.0.0 | gene database: nr2.0.0 | calc_mgc 2.0.0 -y insert.scaled_counts -l 75 | calc_motu 2.0.0 -k mOTU -g 3 -e | taxonomy: ref_mOTU_2.0.0 meta_mOTU_2.0.0
-# call: python mOTUs_v2/motus profile -s test1_single.fastq -n test8 -e
-#consensus_taxonomy	test8
+# call: python mOTUs_v2/motus profile -s test1_single.fastq -n test9 -e
+#consensus_taxonomy	test9
 Kandleria vitulina [ref_mOTU_v2_0001]	0.0688211617
 Methyloversatilis universalis [ref_mOTU_v2_0002]	0.0000000000
 ...
