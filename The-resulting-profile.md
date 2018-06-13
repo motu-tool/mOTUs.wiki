@@ -89,3 +89,16 @@ You can print the result in [BIOM format version 1.0](http://biom-format.org/) w
             {"id":"ref_mOTU_v2_0002", "metadata":{"name":"Methyloversatilis universalis",
                                        "NCBI_id":"378211"}},
 ```
+
+## Print full name for the species ```[-u]```
+
+```
+# git tag version 2.0.0 |  motus version 2.0.0 | map_tax 2.0.0 | gene database: nr2.0.0 | calc_mgc 2.0.0 -y insert.scaled_counts -l 75 | calc_motu 2.0.0 -k mOTU -g 3 -u | taxonomy: ref_mOTU_2.0.0 meta_mOTU_2.0.0
+# call: python mOTUs_v2/motus profile -s test1_single.fastq -n test8 -u
+#mOTU	consensus_taxonomy	test8
+...
+ref_mOTU_v2_0033	Streptococcus mitis	0.0304056010
+ref_mOTU_v2_0034	Escherichia albertii	0.0000394910
+ref_mOTU_v2_0035	Escherichia sp. [C KTE11/KTE52/KTE96/KTE159/TW09308]	0.0037182409
+```
+Note that now we have 3 columns. The second column is the full name of the species. The result for mOTUs 35 without ```-u``` is ```Escherichia sp. [ref_mOTU_v2_0035]	0.0037182409```. This is due to the fact that in NCBI there are five different _Escherichia sp._ genomes and with our tool we classify them as same species.
