@@ -8,6 +8,14 @@ When you profile at the mOTU level, you get 2 tab-separated columns: FIrst NCBI_
 Kandleria vitulina [ref_mOTU_v2_0001]	0.0688211617
 Methyloversatilis universalis [ref_mOTU_v2_0002]	0.0000000000
 Megasphaera genomosp. [ref_mOTU_v2_0003]	0.0234955832
+...
+Thermoproteus uzoniensis [ref_mOTU_v2_5304]	0.0000000000
+Paenibacillus sp. [ref_mOTU_v2_5305]	0.0030541740
+unknown Bdellovibrio [meta_mOTU_v2_5307]	0.0000000000
+unknown Alphaproteobacteria [meta_mOTU_v2_5308]	0.0000031719
+...
+unknown Clostridiales [meta_mOTU_v2_7800]	0.0000000000
+-1	0.2307163722
 ```
 
 You can easily remove the first two rows with:
