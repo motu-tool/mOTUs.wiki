@@ -55,22 +55,22 @@ Megasphaera genomosp. [ref_mOTU_v2_0003]	699192	0.0234955832
 ```
 
 ## Print the full rank taxonomy
-With -q you can print the full rank taxonomy (up to the one selected with ```-k```). For example, the result of ```motus profile -s test.fq -n test5 -k class -q``` is:
+With -q you can print the full rank taxonomy (up to the one selected with ```-k```). For example, the result of ```motus profile -s test1_single.fastq -n test5 -k class -q``` is:
 ```
-# git tag version 0.4 |  motus version 0.4 | map_tax 0.4 | gene database: nr0.4 | calc_mgc 0.4 -y insert.scaled_counts  | calc_motu 0.4 -k class -g 3 -q | taxonomy: refOTU_0.4 metaOTU_0.4
-# call: python /bin/mOTUs_v2/motus profile -s test.fq -n test5 -k class -q
-#consensus_name	test5
-k__Archaea|p__Nanoarchaeota|c__Nanoarchaeota class incertae sedis	36
-k__Archaea|p__Crenarchaeota|c__Thermoprotei	1278
-k__Archaea|p__Crenarchaeota|c__Crenarchaeota class incertae sedis [YNPFFA]	0
+# git tag version 2.0.0 |  motus version 2.0.0 | map_tax 2.0.0 | gene database: nr2.0.0 | calc_mgc 2.0.0 -y insert.scaled_counts -l 75 | calc_motu 2.0.0 -k class -g 3 | taxonomy: ref_mOTU_2.0.0 meta_mOTU_2.0.0
+# call: python mOTUs_v2/motus profile -s test1_single.fastq -n test5 -k class -q
+#consensus_taxonomy	test5
+k__Archaea|p__Nanoarchaeota|c__Nanoarchaeota class incertae sedis	0.0235010600
+k__Archaea|p__Crenarchaeota|c__Thermoprotei	0.0005106200
+k__Archaea|p__Crenarchaeota|c__Crenarchaeota class incertae sedis [YNPFFA]	0.0000000000
 ```
 
-If you add ```-p``` you will get the full rank of NCBI taxonomy ids. Calling ```motus profile -s test.fq -n test6 -k class -q -p``` will produce:
+If you add ```-p``` you will get the full rank of NCBI taxonomy ids. Calling ```motus profile -s test1_single.fastq -n test6 -k class -q -p``` will produce:
 ```
-# git tag version 0.4 |  motus version 0.4 | map_tax 0.4 | gene database: nr0.4 | calc_mgc 0.4 -y insert.scaled_counts  | calc_motu 0.4 -k class -g 3 -q -p | taxonomy: refOTU_0.4 metaOTU_0.4
-# call: python /bin/mOTUs_v2/motus profile -s test.fq -n test6 -k class -q -p
-#consensus_name	NCBI_tax_id	test6
-k__Archaea|p__Nanoarchaeota|c__Nanoarchaeota class incertae sedis	2157|192989|NA	36
-k__Archaea|p__Crenarchaeota|c__Thermoprotei	2157|28889|183924	1278
-k__Archaea|p__Crenarchaeota|c__Crenarchaeota class incertae sedis [YNPFFA]	2157|28889|NA	0
+# git tag version 2.0.0 |  motus version 2.0.0 | map_tax 2.0.0 | gene database: nr2.0.0 | calc_mgc 2.0.0 -y insert.scaled_counts -l 75 | calc_motu 2.0.0 -k class -g 3 -p | taxonomy: ref_mOTU_2.0.0 meta_mOTU_2.0.0
+# call: python mOTUs_v2/motus profile -s test1_single.fastq -n test6 -k class -q -p
+#consensus_taxonomy	NCBI_tax_id	test5
+k__Archaea|p__Nanoarchaeota|c__Nanoarchaeota class incertae sedis	2157|192989|NA	0.0235010600
+k__Archaea|p__Crenarchaeota|c__Thermoprotei	2157|28889|183924	0.0005106200
+k__Archaea|p__Crenarchaeota|c__Crenarchaeota class incertae sedis [YNPFFA]	2157|28889|NA	0.0000000000
 ```
