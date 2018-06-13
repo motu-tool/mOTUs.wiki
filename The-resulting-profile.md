@@ -44,14 +44,14 @@ Note that now there are only two columns (consensus names and values).
 
 ## Add the NCBI taxonomy id
 
-With ```-p``` you add the NCBI taxonomy id to the profile. Hence you will have 4 columns when profiling at the level of the mOTUs, and three otherwise. For example, the result of ```motus profile -s test.fq -n test4 -p``` is:
+With ```-p``` you add the NCBI taxonomy id to the profile. Hence you will have 3 columns when profiling at the level of the mOTUs, and two otherwise. For example, the result of ```motus profile -s test1_single.fastq -n test4 -p``` is:
 ```
-# git tag version 0.4 |  motus version 0.4 | map_tax 0.4 | gene database: nr0.4 | calc_mgc 0.4 -y insert.scaled_counts  | calc_motu 0.4 -k mOTU -g 3 -p | taxonomy: refOTU_0.4 metaOTU_0.4
-# call: python /bin/mOTUs_v2/motus profile -s test.fq -n test4 -p
-#mOTU	consensus_name	NCBI_tax_id	test4
-refOTU_v2_0001	Kandleria vitulina	1630	129
-refOTU_v2_0002	Methyloversatilis universalis	378211	4
-refOTU_v2_0003	Megasphaera genomosp. type_1 [C]	699192	0
+# git tag version 2.0.0 |  motus version 2.0.0 | map_tax 2.0.0 | gene database: nr2.0.0 | calc_mgc 2.0.0 -y insert.scaled_counts -l 75 | calc_motu 2.0.0 -k mOTU -g 3 -p | taxonomy: ref_mOTU_2.0.0 meta_mOTU_2.0.0
+# call: python mOTUs_v2/motus profile -s test1_single.fastq -n test4 -p
+#consensus_taxonomy	NCBI_tax_id	test4
+Kandleria vitulina [ref_mOTU_v2_0001]	1630	0.0688211617
+Methyloversatilis universalis [ref_mOTU_v2_0002]	378211	0.0000000000
+Megasphaera genomosp. [ref_mOTU_v2_0003]	699192	0.0234955832
 ```
 
 ## Print the full rank taxonomy
