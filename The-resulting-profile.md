@@ -91,7 +91,7 @@ You can print the result in [BIOM format version 1.0](http://biom-format.org/) w
 ```
 
 ## Print full name for the species ```[-u]```
-
+With ```-u``` is possible to print the full name of the mOTUs. For example, the result of ```motus profile -s test1_single.fastq -n test8 -p``` is:
 ```
 # git tag version 2.0.0 |  motus version 2.0.0 | map_tax 2.0.0 | gene database: nr2.0.0 | calc_mgc 2.0.0 -y insert.scaled_counts -l 75 | calc_motu 2.0.0 -k mOTU -g 3 -u | taxonomy: ref_mOTU_2.0.0 meta_mOTU_2.0.0
 # call: python mOTUs_v2/motus profile -s test1_single.fastq -n test8 -u
@@ -105,4 +105,5 @@ Note that now we have 3 columns. The second column is the full name of the speci
 ```
 Escherichia sp. [ref_mOTU_v2_0035]	0.0037182409
 ```
-This is due to the fact that in NCBI there are five different _Escherichia sp._ genomes and with our tool we classify them as genomes from the same species.
+For visualization purposes we print a shorter version of the full name.
+In NCBI these five genomes (KTE11/KTE52/KTE96/KTE159/TW09308) are classified as _Escherichia sp._ (only genus level information). With mOTUs these five genomes are clustered and recognize that they belong to the same species.
