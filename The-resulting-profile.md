@@ -69,7 +69,7 @@ If you add ```-p``` you will get the full rank of NCBI taxonomy ids. Calling ```
 ```
 # git tag version 2.0.0 |  motus version 2.0.0 | map_tax 2.0.0 | gene database: nr2.0.0 | calc_mgc 2.0.0 -y insert.scaled_counts -l 75 | calc_motu 2.0.0 -k class -g 3 -p | taxonomy: ref_mOTU_2.0.0 meta_mOTU_2.0.0
 # call: python mOTUs_v2/motus profile -s test1_single.fastq -n test6 -k class -q -p
-#consensus_taxonomy	NCBI_tax_id	test5
+#consensus_taxonomy	NCBI_tax_id	test6
 k__Archaea|p__Nanoarchaeota|c__Nanoarchaeota class incertae sedis	2157|192989|NA	0.0235010600
 k__Archaea|p__Crenarchaeota|c__Thermoprotei	2157|28889|183924	0.0005106200
 k__Archaea|p__Crenarchaeota|c__Crenarchaeota class incertae sedis [YNPFFA]	2157|28889|NA	0.0000000000
