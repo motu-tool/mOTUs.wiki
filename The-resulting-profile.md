@@ -15,7 +15,7 @@ You can easily remove the first two rows with:
 tail -n+3 taxonomic_profiling.txt
 ```
 
-## Print the result as counts
+## Print the result as counts ```[-c]```
 
 As default we print the result as relative abundance. With ```-c``` is possible to print the result as counts. For example, the result of ```motus profile -s test1_single.fastq -n test2 -c``` is:
 ```
@@ -28,7 +28,7 @@ Megasphaera genomosp. [ref_mOTU_v2_0003]	12
 ```
 
 
-## Change the taxonomy level
+## Change the taxonomy level ```[-k]```
 
 With ```-k``` is possible to change the taxonomy level. For example, the result of ```motus profile -s test1_single.fastq -n test3 -k class``` is:
 ```
@@ -42,7 +42,7 @@ Cyanobacteria	0.0090374928
 
 Note that now there are only two columns (consensus names and values).
 
-## Add the NCBI taxonomy id
+## Add the NCBI taxonomy id ```[-p]```
 
 With ```-p``` you add the NCBI taxonomy id to the profile. Hence you will have 3 columns when profiling at the level of the mOTUs, and two otherwise. For example, the result of ```motus profile -s test1_single.fastq -n test4 -p``` is:
 ```
@@ -54,7 +54,7 @@ Methyloversatilis universalis [ref_mOTU_v2_0002]	378211	0.0000000000
 Megasphaera genomosp. [ref_mOTU_v2_0003]	699192	0.0234955832
 ```
 
-## Print the full rank taxonomy
+## Print the full rank taxonomy ```[-q]```
 With -q you can print the full rank taxonomy (up to the one selected with ```-k```). For example, the result of ```motus profile -s test1_single.fastq -n test5 -k class -q``` is:
 ```
 # git tag version 2.0.0 |  motus version 2.0.0 | map_tax 2.0.0 | gene database: nr2.0.0 | calc_mgc 2.0.0 -y insert.scaled_counts -l 75 | calc_motu 2.0.0 -k class -g 3 | taxonomy: ref_mOTU_2.0.0 meta_mOTU_2.0.0
