@@ -18,6 +18,8 @@ unknown Clostridiales [meta_mOTU_v2_7800]	0.0000000000
 -1	0.2307163722
 ```
 
+There are 5232 ref_mOTUs (= species with a reference genome) and 2494 meta_mOTUs (= species without a reference genome).
+
 You can easily remove the first two rows with:
 ```bash
 tail -n+3 taxonomic_profiling.txt
