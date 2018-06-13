@@ -52,7 +52,7 @@ Cyanobacteria	0.0090374928
 
 ## Add the NCBI taxonomy id ```[-p]```
 
-With ```-p``` you add the NCBI taxonomy id to the profile. Hence you will have 3 columns when profiling at the level of the mOTUs, and two otherwise. For example, the result of ```motus profile -s test1_single.fastq -n test4 -p``` is:
+With ```-p``` you add the NCBI taxonomy id to the profile. Hence you will have 3 columns now, where the second one is the NCBI id. For example, the result of ```motus profile -s test1_single.fastq -n test4 -p``` is:
 ```
 # git tag version 2.0.0 |  motus version 2.0.0 | map_tax 2.0.0 | gene database: nr2.0.0 | calc_mgc 2.0.0 -y insert.scaled_counts -l 75 | calc_motu 2.0.0 -k mOTU -g 3 -p | taxonomy: ref_mOTU_2.0.0 meta_mOTU_2.0.0
 # call: python mOTUs_v2/motus profile -s test1_single.fastq -n test4 -p
