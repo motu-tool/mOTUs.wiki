@@ -19,7 +19,7 @@ motus profile -f sample2.for.fastq -r sample2.rev.fastq -s sample2.single.fastq 
 motus merge -i s1.motu,s2.motu -o all_samples.motu
 ```
 The SNV calling shown on the right can be executed with:
-```
+```shell
 mkdir bam_files
 motus map_snv -f sample1.for.fastq -r sample1.rev.fastq -o bam_files/s1.bam
 motus map_snv -f sample2.for.fastq -r sample2.rev.fastq -s sample2.single.fastq -o bam_files/s2.bam
