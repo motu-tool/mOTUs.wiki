@@ -8,6 +8,8 @@ The mOTUs profiler is a computational tool that estimates relative abundance of 
 ### Installation
 Look at [Installation wiki](https://github.com/motu-tool/mOTUs_v2/wiki/Installation) for more information.
 
+### Workflow
+
 ![simple_workflow](https://oc.embl.de/index.php/s/NrTQNIEYGLiMC92/download)
 
 Taxonomic profiling
