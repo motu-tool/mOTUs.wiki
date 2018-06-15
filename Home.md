@@ -13,7 +13,7 @@ Look at [Installation wiki](https://github.com/motu-tool/mOTUs_v2/wiki/Installat
 ![simple_workflow](https://oc.embl.de/index.php/s/3VywtCMUCUbBNcD/download)
 
 The taxonomic profiling shown here can be executed with:
-```bash
+```shell
 motus profile -f sample1.for.fastq -r sample1.rev.fastq -o s1.motu
 motus profile -f sample2.for.fastq -r sample2.rev.fastq -s sample2.single.fastq -o s2.motu
 motus merge -i s1.motu,s2.motu -o all_samples.motu
