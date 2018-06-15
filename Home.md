@@ -10,7 +10,7 @@ Look at [Installation wiki](https://github.com/motu-tool/mOTUs_v2/wiki/Installat
 
 ### Workflow
 
-![simple_workflow](https://oc.embl.de/index.php/s/E3KxvbEO2MOxZKX/download)
+![simple_workflow](https://oc.embl.de/index.php/s/3VywtCMUCUbBNcD/download)
 
 Taxonomic profiling
 --------
