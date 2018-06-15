@@ -12,6 +12,20 @@ Look at [Installation wiki](https://github.com/motu-tool/mOTUs_v2/wiki/Installat
 
 ![simple_workflow](https://oc.embl.de/index.php/s/3VywtCMUCUbBNcD/download)
 
+The taxonomic profiling shown here can be done with:
+```
+motus profile -f sample1.for.fastq -r sample1.rev.fastq -o s1.motu
+motus profile -f sample2.for.fastq -r sample2.rev.fastq -s sample2.single.fastq -o s2.motu
+motus merge -i s1.motu,s2.motu -o all_samples.motu
+```
+The SNV calling shown on the right can be done with:
+```
+mkdir bam_files
+motus map_snv -f sample1.for.fastq -r sample1.rev.fastq -o bam_files/s1.bam
+motus map_snv -f sample2.for.fastq -r sample2.rev.fastq -s sample2.single.fastq -o bam_files/s2.bam
+motus snv_call -d bam_files -o SNV_profiles
+```
+
 Taxonomic profiling
 --------
 
