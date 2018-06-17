@@ -5,4 +5,4 @@ The input parameters that have an effect on the resulting taxonomic profile are:
 
 The result with **highest recall** is obtained with `-g 1 -l 30 -y base.coverage`, allowing to detect low abundance bugs (at the cost of having more false positives).
 
-The result with **highest precision** is obtained with `-g 6 -l 100 -y insert.scaled_counts`, allowing to detect bugs that are presents reducing the false positives to the minimum.
+The result with **highest precision** is obtained with `-g 6 -l 100 -y insert.scaled_counts`, reducing the false positives to the minimum.
