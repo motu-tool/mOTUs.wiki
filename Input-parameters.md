@@ -1,4 +1,4 @@
 The input parameters that have an effect on the resulting taxonomic profile are:
-* number of marker genes cutoff (`-g`). Every mOTU is composed of 10 marker genes and the read count of the mOTU is calculated as the median of the read counts of the genes that are different from zero. The parameter `-g` defines the minimum number of genes that have to be different from zero.
-* minimum length of the alignment (`-l`)
+* marker genes cutoff (`-g`). Every mOTU is composed of 10 marker genes and the read count of the mOTU is calculated as the median of the read counts of the genes that are different from zero. The parameter `-g` defines the minimum number of genes that have to be different from zero.
+* minimum alignment length (`-l`). Minimum length of the alignment between the read and the marker genes (different from read length). Default value is 75, higher values will produce less false positives (less reads pass the filter) while lower values will recruit more reads, allowing to detect more bugs at the cost of more false positives. Note that this parameter has to be tuned with the average read length, we suggest to choose a value between 45 and 100.
 * type of read counts (`-y`)
