@@ -42,6 +42,7 @@ The `profile` command can be split in:
 
 
 #### Usage
+ *  [How to choose the input parameters](https://github.com/motu-tool/mOTUs_v2/wiki/Input-parameters)
  *  [The resulting profile](https://github.com/motu-tool/mOTUs_v2/wiki/The-resulting-profile)
 
 
