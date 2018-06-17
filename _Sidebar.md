@@ -1,3 +1,4 @@
+* **[Home](Home)**
 * **[Installation](Installation)**
 * **[Taxonomic profiling](Profile)**
    * **[Merge profiles](Merge)**
