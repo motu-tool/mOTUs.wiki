@@ -1,7 +1,6 @@
 * **[Home](Home)**
 * **[Installation](Installation)**
-* **[Taxonomic profiling](Profile)**
-   * **[Merge profiles](Merge)**
+* **[Taxonomic profiling](Taxonomic-profiling)**
    * **[Input parameters](Input-parameters)**
    * **[Output options](The-resulting-profile)**
 * **[SNV calling](Snv_call)**
