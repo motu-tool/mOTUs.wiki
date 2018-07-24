@@ -14,8 +14,8 @@ Look at [Installation wiki](https://github.com/motu-tool/mOTUs_v2/wiki/Installat
 
 The taxonomic profiling shown here can be executed with:
 ```
-motus profile -f sample1.for.fastq -r sample1.rev.fastq -o s1.motu
-motus profile -f sample2.for.fastq -r sample2.rev.fastq -s sample2.single.fastq -o s2.motu
+motus profile -f sample1.for.fastq -r sample1.rev.fastq -n sample1 -o s1.motu
+motus profile -f sample2.for.fastq -r sample2.rev.fastq -s sample2.single.fastq -n sample2 -o s2.motu
 motus merge -i s1.motu,s2.motu -o all_samples.motu
 ```
 The SNV calling shown on the right can be executed with:
