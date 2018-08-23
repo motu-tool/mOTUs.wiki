@@ -86,6 +86,8 @@ k__Archaea|p__Crenarchaeota|c__Crenarchaeota class incertae sedis [YNPFFA]	2157|
 ## CAMI (BioBoxes) format ```[-C]```
 You can print the result in [BioBoxes format](https://github.com/bioboxes/rfc/tree/master/data-format) with ```-C```. Note that the mOTUs species definition and the NCBI species definition is not always congruent. As a result, you can decide three methods to save the result in CAMI format: *"precision"*, where the discrepancies are deleted; *"recall"*, where the relative abundances of the discrepancies are split and *"parenthesis"* where all the discrepancies are kept.
 
+Check in the following examples what happen to the species *Pseudomonas sp. GM67* (NCBI tax id:1144335) and *Pseudomonas sp. GM60* (NCBI tax id:1144334) that in the mOTUs clustering are classified as belonging to the same species.
+
 Calling ```motus profile -s test1_single.fastq -n test7 -C parenthesis``` produces:
 ```
 # Taxonomic Profiling Output
