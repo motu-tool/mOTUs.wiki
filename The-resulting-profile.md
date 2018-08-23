@@ -85,7 +85,21 @@ k__Archaea|p__Crenarchaeota|c__Crenarchaeota class incertae sedis [YNPFFA]	2157|
 
 ## CAMI (BioBoxes) format ```[-C]```
 You can print the result in [BioBoxes format](https://github.com/bioboxes/rfc/tree/master/data-format) with ```-C```. Note that the mOTUs species definition and the NCBI species definition is not always congruent. As a result, you can decide three methods to save the result in CAMI format: *"precision"*, where the discrepancies are deleted; *"recall"*, where the relative abundances of the discrepancies are split and *"parenthesis"* where all the discrepancies are kept.
+
 Calling ```motus profile -s test1_single.fastq -n test7 -C parenthesis``` produces:
+```
+# Taxonomic Profiling Output
+# git tag version 2.0.0 |  motus version 2.0.0 | map_tax 2.0.0 | gene database: nr2.0.0 | calc_mgc 2.0.0 -y insert.scaled_counts -l 75 | calc_motu 2.0.0 -k mOTU -g 3 -C parenthesis | taxonomy: ref_mOTU_2.0.0 meta_mOTU_2.0.0
+# call: python mOTUs_v2/motus profile -s test1_single.fastq -n test7 -C parenthesis
+
+@SampleID: test7
+@Version:0.9.1
+@Ranks:superkingdom|phylum|class|order|family|genus|species
+@TaxonomyID: Sep 16 2015
+@@TAXID	RANK	TAXPATH	TAXPATHSN	PERCENTAGE
+2	superkingdom	2	Bacteria	100.0
+```
+
 
 ## BIOM format ```[-B]```
 You can print the result in [BIOM format version 1.0](http://biom-format.org/) with ```-B```. Calling ```motus profile -s test1_single.fastq -n test8 -B``` will produce a [JSON file](http://biom-format.org/documentation/format_versions/biom-1.0.html):
