@@ -20,3 +20,4 @@ motus calc_motu -i mgc_reads.count -o taxonomy.txt
   * **-v** *(INT)*, verbose level: 1=error, 2=warning, 3=message, 4+=debugging. The default value is 3.
   * **-c**, print result as counts instead of relative abundances.
   * **-p**, print the NCBI id for every species.
+  * **-C** *(STR)*, print result in CAMI format (BioBoxes format 0.9.1). Note that the mOTUs species definition and the NCBI species definition is not always congruent. As a result, you can decide three methods to save the result in CAMI format: *"precision"*, where the discrepancies are deleted; *"recall"*, where the relative abundances of the discrepancies are split and *"parenthesis"* where all the discrepancies are kept. Check [*The resulting profile* page](https://github.com/motu-tool/mOTUs_v2/wiki/The-resulting-profile#cami-bioboxes-format--c) for more information and examples.
