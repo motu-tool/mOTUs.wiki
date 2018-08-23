@@ -84,13 +84,14 @@ k__Archaea|p__Crenarchaeota|c__Crenarchaeota class incertae sedis [YNPFFA]	2157|
 ```
 
 ## CAMI (BioBoxes) format ```[-C]```
-You can print the result in [BioBoxes format](https://github.com/bioboxes/rfc/tree/master/data-format) with ```-C```.
+You can print the result in [BioBoxes format](https://github.com/bioboxes/rfc/tree/master/data-format) with ```-C```. Note that the mOTUs species definition and the NCBI species definition is not always congruent. As a result, you can decide three methods to save the result in CAMI format: *"precision"*, where the discrepancies are deleted; *"recall"*, where the relative abundances of the discrepancies are split and *"parenthesis"* where all the discrepancies are kept.
+Calling ```motus profile -s test1_single.fastq -n test7 -C parenthesis``` produces:
 
 ## BIOM format ```[-B]```
-You can print the result in [BIOM format version 1.0](http://biom-format.org/) with ```-B```. Calling ```motus profile -s test1_single.fastq -n test7 -B``` will produce a [JSON file](http://biom-format.org/documentation/format_versions/biom-1.0.html):
+You can print the result in [BIOM format version 1.0](http://biom-format.org/) with ```-B```. Calling ```motus profile -s test1_single.fastq -n test8 -B``` will produce a [JSON file](http://biom-format.org/documentation/format_versions/biom-1.0.html):
 ```
 {
-    "id": "test7",
+    "id": "test8",
     "format": "Biological Observation Matrix 1.0.0",
     "format_url": "http://biom-format.org",
     "type": "OTU table",
@@ -104,11 +105,11 @@ You can print the result in [BIOM format version 1.0](http://biom-format.org/) w
 ```
 
 ## Print full species name ```[-u]```
-With ```-u``` is possible to print the full name of the mOTUs. For example, the result of ```motus profile -s test1_single.fastq -n test8 -u``` is:
+With ```-u``` is possible to print the full name of the mOTUs. For example, the result of ```motus profile -s test1_single.fastq -n test9 -u``` is:
 ```
 # git tag version 2.0.0 |  motus version 2.0.0 | map_tax 2.0.0 | gene database: nr2.0.0 | calc_mgc 2.0.0 -y insert.scaled_counts -l 75 | calc_motu 2.0.0 -k mOTU -g 3 -u | taxonomy: ref_mOTU_2.0.0 meta_mOTU_2.0.0
-# call: python mOTUs_v2/motus profile -s test1_single.fastq -n test8 -u
-#mOTU	consensus_taxonomy	test8
+# call: python mOTUs_v2/motus profile -s test1_single.fastq -n test9 -u
+#mOTU	consensus_taxonomy	test9
 ...
 ref_mOTU_v2_0033	Streptococcus mitis	0.0304056010
 ref_mOTU_v2_0034	Escherichia albertii	0.0000394910
@@ -122,11 +123,11 @@ For visualization purposes we print a shorter version of the full name.
 In NCBI these five genomes (KTE11/KTE52/KTE96/KTE159/TW09308) are classified as _Escherichia sp._ (only genus level information). With mOTUs these five genomes are clustered and recognize that they belong to the same species.
 
 ## Print only ref_mOTUs ```[-e]```
-With ```-e``` is possible to print only the ref_mOTUs, all the meta_mOTUs will be added to -1. For example, the result of ```motus profile -s test1_single.fastq -n test9 -e``` is:
+With ```-e``` is possible to print only the ref_mOTUs, all the meta_mOTUs will be added to -1. For example, the result of ```motus profile -s test1_single.fastq -n test10 -e``` is:
 ```
 # git tag version 2.0.0 |  motus version 2.0.0 | map_tax 2.0.0 | gene database: nr2.0.0 | calc_mgc 2.0.0 -y insert.scaled_counts -l 75 | calc_motu 2.0.0 -k mOTU -g 3 -e | taxonomy: ref_mOTU_2.0.0 meta_mOTU_2.0.0
-# call: python mOTUs_v2/motus profile -s test1_single.fastq -n test9 -e
-#consensus_taxonomy	test9
+# call: python mOTUs_v2/motus profile -s test1_single.fastq -n test10 -e
+#consensus_taxonomy	test10
 Kandleria vitulina [ref_mOTU_v2_0001]	0.0688211617
 Methyloversatilis universalis [ref_mOTU_v2_0002]	0.0000000000
 ...
