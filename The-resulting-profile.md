@@ -98,8 +98,36 @@ Calling ```motus profile -s test1_single.fastq -n test7 -C parenthesis``` produc
 @TaxonomyID: Sep 16 2015
 @@TAXID	RANK	TAXPATH	TAXPATHSN	PERCENTAGE
 2	superkingdom	2	Bacteria	100.0
+...
+28221	class	2|1224|28221	Bacteria|Proteobacteria|Deltaproteobacteria	2.20702
+...
+34029	species	2|1224|28216|80840||88|34029	Bacteria|Proteobacteria|Betaproteobacteria|Burkholderiales||Leptothrix|Leptothrix cholodnii	0.04191
+(1144335/1144334)	species	2|1224|1236|72274|135621|286|(1144335/1144334)	Bacteria|Proteobacteria|Gammaproteobacteria|Pseudomonadales|Pseudomonadaceae|Pseudomonas|(Pseudomonas sp. GM67/Pseudomonas sp. GM60)	2.4000
 ```
 
+Calling ```motus profile -s test1_single.fastq -n test7 -C precision``` produces:
+```
+...
+@@TAXID	RANK	TAXPATH	TAXPATHSN	PERCENTAGE
+2	superkingdom	2	Bacteria	100.0
+...
+28221	class	2|1224|28221	Bacteria|Proteobacteria|Deltaproteobacteria	2.20702
+...
+34029	species	2|1224|28216|80840||88|34029	Bacteria|Proteobacteria|Betaproteobacteria|Burkholderiales||Leptothrix|Leptothrix cholodnii	0.04191
+```
+
+Calling ```motus profile -s test1_single.fastq -n test7 -C parenthesis``` produces:
+```
+...
+@@TAXID	RANK	TAXPATH	TAXPATHSN	PERCENTAGE
+2	superkingdom	2	Bacteria	100.0
+...
+28221	class	2|1224|28221	Bacteria|Proteobacteria|Deltaproteobacteria	2.20702
+...
+34029	species	2|1224|28216|80840||88|34029	Bacteria|Proteobacteria|Betaproteobacteria|Burkholderiales||Leptothrix|Leptothrix cholodnii	0.04191
+1144335	species	2|1224|1236|72274|135621|286|(1144335/1144334)	Bacteria|Proteobacteria|Gammaproteobacteria|Pseudomonadales|Pseudomonadaceae|Pseudomonas|(Pseudomonas sp. GM67/Pseudomonas sp. GM60)	1.2000
+1144334	species	2|1224|1236|72274|135621|286|(1144335/1144334)	Bacteria|Proteobacteria|Gammaproteobacteria|Pseudomonadales|Pseudomonadaceae|Pseudomonas|(Pseudomonas sp. GM67/Pseudomonas sp. GM60)	1.2000
+```
 
 ## BIOM format ```[-B]```
 You can print the result in [BIOM format version 1.0](http://biom-format.org/) with ```-B```. Calling ```motus profile -s test1_single.fastq -n test8 -B``` will produce a [JSON file](http://biom-format.org/documentation/format_versions/biom-1.0.html):
