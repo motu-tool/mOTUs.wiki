@@ -11,6 +11,7 @@ Type `motus snv_call` to print the *snv_call* options.
   * **-t** *(DIR)*, Number of threads. Default=1.
   * **-o** *(DIR)*, Output directory. Will fail if already exists. [Mandatory]
   * **-v** *(INT)*, verbose level: 1=error, 2=warning, 3=message, 4+=debugging. The default value is 3.
+  * **-K** *(INT)*, Save in the output directory all the files and directories produced by metaSNV. By default cov, distances, filtered, snpCaller are deleted
 
 **OUTPUT:**
   * coverage information for each mOTU, both horizontal (cov.tab file) and vertical (perc.tab file) (output directory)
