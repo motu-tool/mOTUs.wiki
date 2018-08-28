@@ -50,7 +50,7 @@ motus profile -s sample.fq -o taxonomy.txt
   * **-B**, print the taxonomy profile in BIOM format.
   * **-q**, print the full rank taxonomy.
   * **-k** *(STR)*, taxonomy level. You can choose between [kingdom, phylum, class, order, family, genus, mOTU].
-  * **-g** *(INT)*, number of marker genes cutoff. Given a mOTU, we calculate its abundance if at least *-g* marker genes have a read count different from 0. A value equal to 1 produce results with higher recall, while higher values produce results with higher precision. The minimum value is 1 and the maximum is 6, the default value is 3.
+  * **-g** *(INT)*, number of marker genes cutoff. Given a mOTU, we calculate its abundance if at least *-g* marker genes have a read count different from 0. A value equal to 1 produce results with higher recall, while higher values produce results with higher precision. The minimum value is 1 and the maximum is 10, the default value is 3.
   * **-t** *(INT)*, number of threads to use when running bwa. It is suggested to use multiple threads, so that *bwa* will run faster.
   * **-v** *(INT)*, verbose level: 1=error, 2=warning, 3=message, 4+=debugging. The default value is 3.
   * **-y** *(STR)*, type of read counts that we use. Possible values: [base.coverage, insert.raw_counts, insert.scaled_counts].
