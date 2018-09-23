@@ -48,6 +48,6 @@ Install dependencies with conda
 If you have [conda](https://conda.io/docs/), you can install the dependencies and create an enviroment:
 ```bash
 cd mOTUs_v2/env
-conda env create -n mOTUs_v2 --file mOTUs_v2.yaml
+conda env create -f mOTUs_v2.yaml
 source activate mOTUs_v2
 ```
