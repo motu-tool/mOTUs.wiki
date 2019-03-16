@@ -5,7 +5,8 @@
 5. [Increase precision or recall](https://github.com/motu-tool/mOTUs_v2/wiki/Input-parameters)
 6. [Advance usage](https://github.com/motu-tool/mOTUs_v2/wiki/Advance-usage)
 
-#### Usage
+Usage
+----
 
 Type `motus` for more information on the software.
 
