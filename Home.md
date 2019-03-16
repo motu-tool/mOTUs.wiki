@@ -6,7 +6,7 @@ Installation
 --------
 Look at [Installation wiki](https://github.com/motu-tool/mOTUs_v2/wiki/Installation) for more information.
 
-Taxonomic profiling of metagenomes and metatranscriptomes
+Taxonomy profiling of metagenomes and metatranscriptomes
 --------
 1. [Profile one sample](https://github.com/motu-tool/mOTUs_v2/wiki/Profile-one-sample);
 2. [Merge profiles into a table](https://github.com/motu-tool/mOTUs_v2/wiki/Merge-profiles-into-a-table);
@@ -30,7 +30,7 @@ Simple examples
 
 ![simple_workflow](https://oc.embl.de/index.php/s/3VywtCMUCUbBNcD/download)
 
-The taxonomic profiling shown here can be executed with:
+The taxonomy profiling shown here can be executed with:
 ```
 motus profile -f sample1.for.fastq -r sample1.rev.fastq -n sample1 -o s1.motu
 motus profile -f sample2.for.fastq -r sample2.rev.fastq -s sample2.single.fastq -n sample2 -o s2.motu
