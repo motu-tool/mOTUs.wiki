@@ -1,6 +1,6 @@
 There are many parameters that affect the way the profile is printed.
 The following list of parameters can be used with ```motus profile```.
-Check [this page](https://github.com/motu-tool/mOTUs_v2/wiki/Profile-one-sample) for more information on the printed profile.
+Check [this page](https://github.com/motu-tool/mOTUs_v2/wiki/Explain-the-resulting-profile) for more information on the printed profile.
 
 ## Print the result as counts ```[-c]```
 
