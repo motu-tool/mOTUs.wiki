@@ -34,6 +34,9 @@ You can merge all files contained in the directory with the `-d` option:
 motus merge -d results
 ```
 
+Result
+----
+
 You can specify the output file with `-o`. The merged file looks like:
 ```
 # motus version 2.1.0 | merge 2.1.0 | info merged profiles: # git tag version 2.0.0 |  motus version 2.0.0 | map_tax 2.0.0 | gene database: nr2.0.0 | calc_mgc 2.0.0 -y insert.raw_counts -l 75 | calc_motu 2.0.0 -k mOTU -g 3 -c | taxonomy: ref_mOTU_2.0.0 meta_mOTU_2.0.0 
