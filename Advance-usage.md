@@ -1,6 +1,3 @@
-Advance usage
---------
-
 Type `motus` for more information on the software.
 
 To execute the motus profiler you need to call `motus <command> [options]`. The possible values for *command* are: 
