@@ -2,6 +2,9 @@
 * **[Installation](Installation)**
 * **[Taxonomy profiling](https://github.com/motu-tool/mOTUs_v2/wiki#taxonomy-profiling-of-metagenomes-and-metatranscriptomes)**
    * **[Profile one sample](Profile-one-sample)**
-   * **[Input parameters](Input-parameters)**
+   * **[Merge profiles](Merge-profiles-into-a-table)**
+   * **[Explain profiles](Explain-the-resulting-profile)**
    * **[Output options](The-resulting-profile)**
+   * **[Precision and recall](Input-parameters)**
+   * **[Advance usage](Advance-usage)**
 * **[SNV calling](https://github.com/motu-tool/mOTUs_v2/wiki#snv-calling)**
