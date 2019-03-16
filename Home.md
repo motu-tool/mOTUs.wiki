@@ -8,12 +8,12 @@ Look at [Installation wiki](https://github.com/motu-tool/mOTUs_v2/wiki/Installat
 
 Taxonomic profiling of metagenomes and metatranscriptomes
 --------
-1. [Profile one sample](https://github.com/motu-tool/mOTUs_v2/wiki/profile_1_sample);
-2. [Merge profiles into a table](https://github.com/motu-tool/mOTUs_v2/wiki/merge_profiles);
-3. [Explain the resulting profile](https://github.com/motu-tool/mOTUs_v2/wiki/explane_profiles);
+1. [Profile one sample](https://github.com/motu-tool/mOTUs_v2/wiki/Profile-one-sample);
+2. [Merge profiles into a table](https://github.com/motu-tool/mOTUs_v2/wiki/Merge-profiles-into-a-table);
+3. [Explain the resulting profile](https://github.com/motu-tool/mOTUs_v2/wiki/Explain-the-resulting-profile);
 4. [Parameters to change the resulting profiles](https://github.com/motu-tool/mOTUs_v2/wiki/The-resulting-profile)
 5. [Increase precision or recall](https://github.com/motu-tool/mOTUs_v2/wiki/Input-parameters)
-6. [Advance usage](https://github.com/motu-tool/mOTUs_v2/wiki/advance_usage)
+6. [Advance usage](https://github.com/motu-tool/mOTUs_v2/wiki/Advance-usage)
 
 
 
