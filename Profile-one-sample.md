@@ -27,5 +27,30 @@ motus profile -f for_r_lane1.fq,for_r_lane2.fq -r rev_r_lane1.fq,rev_r_lane2.fq
 
 Specify the name of the sample
 ----
+You can specify the name of the sample with the `-n` option.
+Example:
+```
+motus profile -s ERS199259_filetered.fq.gz -n ERS199259
+```
+In the resulting profile, the third header will be:
+```
+#consensus_taxonomy	ERS199259
+```
 
-TO DO
+If you do not specify the name, then the third header will be:
+```
+#consensus_taxonomy	unnamed sample
+```
+Note that the name that is specified with `-n` will be used in the [merge](https://github.com/motu-tool/mOTUs_v2/wiki/Merge-profiles-into-a-table) function of motus.
+
+If you do not specify the names, and merge samples, then it will not be possible to understand which column correspond to which sample. Example:
+```
+motus profile -s ERS199259_filetered.fq.gz -o ERS199259.motus
+motus profile -s SRS190579_filetered.fq.gz -o SRS190579.motus
+
+motus merge -i ERS199259.motus,SRS190579.motus
+
+  #consensus_taxonomy                       unnamed sample    unnamed sample
+  Kandleria vitulina [ref_mOTU_v2_0001]                 93                42
+  Methyloversatilis universalis [ref_mOTU_v2_0002]       0                 4
+```
