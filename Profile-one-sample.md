@@ -54,3 +54,12 @@ motus merge -i ERS199259.motus,SRS190579.motus
   Kandleria vitulina [ref_mOTU_v2_0001]                 93                42
   Methyloversatilis universalis [ref_mOTU_v2_0002]       0                 4
 ```
+
+
+Number of threads
+----
+You can specify the number of threads that you want to use with the `-t` option. Example:
+```
+motus profile -s ERS199259_filetered.fq.gz -t 4
+```
+We suggest to use 4 or 8 threads, note that the time needed for profiling is not scaling linearly with the number of threads. 
