@@ -63,3 +63,45 @@ You can specify the number of threads that you want to use with the `-t` option.
 motus profile -s ERS199259_filetered.fq.gz -t 4
 ```
 We suggest to use 4 or 8 threads, note that the time needed for profiling is not scaling linearly with the number of threads. 
+
+
+
+Use of stderr and stdout
+----
+As default, the profile is printed to the standard output, and the messages are printed to the standard error.
+Hence, you can separate messages and result with the following code:
+```
+motus profile -s test1.fastq > ~/Desktop/result 2> ~/Desktop/messages
+```
+Where `~/Desktop/result` contains:
+```
+head ~/Desktop/result 
+ # git tag version 2.1.0 |  motus version 2.1.0 | map_tax 2.1.0 | gene database: nr2.1.0 | calc_mgc 2.1.0 -y insert.scaled_counts -l 75 | calc_motu 2.1.0 -k mOTU -C no_CAMI -g 3 | taxonomy: ref_mOTU_2.1.0 meta_mOTU_2.1.0
+ # call: python mOTUs_v2/motus profile -s test1.fastq
+ #consensus_taxonomy	unnamed sample
+ Kandleria vitulina [ref_mOTU_v2_0001]	0.0688211617
+ Methyloversatilis universalis [ref_mOTU_v2_0002]	0.0000000000
+ Megasphaera genomosp. [ref_mOTU_v2_0003]	0.0234955832
+```
+And `~/Desktop/messages` contains:
+```
+head ~/Desktop/messages 
+ [main]  MAP_TAX -----------
+ [main] Number of detected lanes: 1
+ [main] Run bwa on lane 1
+  [map_db](map single reads) 8.68 sec
+ [main] Total time map_tax: 8.69 sec
+ [main]  CALC_MGC -----------
+```
+
+Save profile to file
+----
+
+It is possible to save the profile with the `-o` option. Example:
+```
+motus profile -s test1.fastq -o ~/Desktop/result.motus
+```
+is equivalent to:
+```
+motus profile -s test1.fastq > ~/Desktop/result.motus
+```
