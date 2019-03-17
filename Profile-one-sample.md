@@ -107,7 +107,7 @@ motus profile -s test1.fastq > ~/Desktop/result.motus
 ```
 
 
-Save intermediate file
+Save intermediate files
 ----
 The reads from fastq files are mapped through bwa ([Li H. and Durbin R. (2009) Bioinformatics](http://bio-bwa.sourceforge.net/)) to the mOTUs database and filtered for the length of the alignment (`-l` option) and the percentage identity of the alignment (97%).
 You can save the filtered reads with `-I` to a bam file:
