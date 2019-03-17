@@ -3,6 +3,15 @@ The output is a file with the relative abundance (or read counts) of the prokary
 
 To profile samples we will use the command `profile`, type `motus profile` for the list of parameters.
 
+Content of this page:
+* [specify fastq input files](https://github.com/motu-tool/mOTUs_v2/wiki/Profile-one-sample#specify-fastq-input-files)
+* [specify the name of the sample](https://github.com/motu-tool/mOTUs_v2/wiki/Profile-one-sample#specify-the-name-of-the-sample)
+* [number of threads](https://github.com/motu-tool/mOTUs_v2/wiki/Profile-one-sample#number-of-threads)
+* [use of stderr and stdout](https://github.com/motu-tool/mOTUs_v2/wiki/Profile-one-sample#use-of-stderr-and-stdout)
+* [save profile to file](https://github.com/motu-tool/mOTUs_v2/wiki/Profile-one-sample#save-profile-to-file)
+* [ave intermediate files](https://github.com/motu-tool/mOTUs_v2/wiki/Profile-one-sample#save-intermediate-files)
+
+
 Specify fastq input files
 ----
 As fastq input is possible to provide paired end reads:
