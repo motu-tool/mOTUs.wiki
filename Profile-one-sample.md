@@ -9,7 +9,7 @@ Content of this page:
 * [number of threads](https://github.com/motu-tool/mOTUs_v2/wiki/Profile-one-sample#number-of-threads)
 * [use of stderr and stdout](https://github.com/motu-tool/mOTUs_v2/wiki/Profile-one-sample#use-of-stderr-and-stdout)
 * [save profile to file](https://github.com/motu-tool/mOTUs_v2/wiki/Profile-one-sample#save-profile-to-file)
-* [ave intermediate files](https://github.com/motu-tool/mOTUs_v2/wiki/Profile-one-sample#save-intermediate-files)
+* [save intermediate files](https://github.com/motu-tool/mOTUs_v2/wiki/Profile-one-sample#save-intermediate-files)
 
 
 Specify fastq input files
