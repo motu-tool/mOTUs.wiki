@@ -105,3 +105,26 @@ is equivalent to:
 ```
 motus profile -s test1.fastq > ~/Desktop/result.motus
 ```
+
+
+Save intermediate file
+----
+The reads from fastq files are mapped through bwa ([Li H. and Durbin R. (2009) Bioinformatics](http://bio-bwa.sourceforge.net/)) to the mOTUs database and filtered for the length of the alignment (`-l` option) and the percentage identity of the alignment (97%).
+You can save the filtered reads with `-I` to a bam file:
+```
+motus profile -s test1.fastq -I test1.bam
+```
+And profile providing this bam file as input:
+```
+motus profile -i test1.bam
+```
+If you want to run mOTUs with different parameters, you can save the intermediate bam file and provide it as input afterwards. Example:
+```
+motu profile -s test1.fq -I test1.bam -l 40 -o result_l40.motus
+motu profile -i test1.bam -l 70 -o result_l70.motus
+motu profile -i test1.bam -l 100 -o result_l100.motus
+```
+Here we ran mOTUs with three different read length filters (40, 70 and 100). The first line takes 40 mins, while the last two take 5 mins each (this is due to the fact that running bwa takes 80% of the total computation time).
+Note that the filtered reads saved in the first line are filtered for `-l 40`, hence it's possible to then filter for `-l 70`. It is not possible to do the contrary: if you filter out the reads shorter than 70, then you miss the reads with a mapping length in between 40 and 70. 
+
+In a similar manner, it is possible to save the marker gene cluster (MGC) counts with `-M` and load them with `-m`.
