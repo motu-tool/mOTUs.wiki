@@ -5,6 +5,6 @@
    * **[Merge profiles](Merge-profiles-into-a-table)**
    * **[Explain profiles](Explain-the-resulting-profile)**
    * **[Parameters to change the resulting profiles](Parameters-to-change-the-resulting-profiles)**
-   * **[Precision and recall](Input-parameters)**
+   * **[Precision and recall](Increase-precision-or-recall)**
    * **[Advance usage](Advance-usage)**
 * **[SNV calling](https://github.com/motu-tool/mOTUs_v2/wiki#snv-calling)**
