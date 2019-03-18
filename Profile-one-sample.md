@@ -73,7 +73,7 @@ motus profile -s ERS199259_filetered.fq.gz -t 4
 ```
 We suggest to use 4 or 8 threads, note that the time needed for profiling is not scaling linearly with the number of threads. 
 
-![thread_graph](https://www.embl.de/download/zeller/milanese/pic_github/threads2.png)
+![thread_graph](https://www.embl.de/download/zeller/milanese/pic_github/threads3.png)
 
 
 
