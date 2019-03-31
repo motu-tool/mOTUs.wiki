@@ -95,7 +95,7 @@ Calling ```motus profile -s test1_single.fastq -n test7 -C precision``` produces
 34029	species	2|1224|28216|80840||88|34029	Bacteria|Proteobacteria|Betaproteobacteria|Burkholderiales||Leptothrix|Leptothrix cholodnii	0.04191
 ```
 
-Calling ```motus profile -s test1_single.fastq -n test7 -C parenthesis``` produces:
+Calling ```motus profile -s test1_single.fastq -n test7 -C recall``` produces:
 ```
 ...
 @@TAXID	RANK	TAXPATH	TAXPATHSN	PERCENTAGE
