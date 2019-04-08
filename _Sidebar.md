@@ -7,4 +7,5 @@
    * **[Parameters to change the resulting profiles](Parameters-to-change-the-resulting-profiles)**
    * **[Precision and recall](Increase-precision-or-recall)**
    * **[Advance usage](Advance-usage)**
+   * **[FAQ](FAQ)**
 * **[SNV calling](https://github.com/motu-tool/mOTUs_v2/wiki#snv-calling)**
