@@ -11,6 +11,7 @@ Taxonomy profiling of metagenomes and metatranscriptomes
 4. [Parameters to change the resulting profiles](https://github.com/motu-tool/mOTUs_v2/wiki/Parameters-to-change-the-resulting-profiles);
 5. [Increase precision or recall](https://github.com/motu-tool/mOTUs_v2/wiki/Increase-precision-or-recall);
 6. [Advance usage](https://github.com/motu-tool/mOTUs_v2/wiki/Advance-usage).
+7. [FAQ](https://github.com/motu-tool/mOTUs_v2/wiki/FAQ).
 
 
 
