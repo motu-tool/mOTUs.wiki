@@ -156,3 +156,21 @@ Thermoproteus uzoniensis [ref_mOTU_v2_5304]	0.0000000000
 Paenibacillus sp. [ref_mOTU_v2_5305]	0.0030541740
 -1	0.5016916385
 ```
+
+## Print all taxonomy levels together ```[-A]```
+With ```-A``` is possible to print all levels together. It produces the same result as calling ```-q``` at all 7 taxonomic levels.
+For example, the result of ```motus profile -s test1_single.fastq -n test11 -A``` is:
+```
+# git tag version 2.5.0 |  motus version 2.5.0 | map_tax 2.5.0 | gene database: nr2.5.0 | calc_mgc 2.5.0 -y insert.scaled_counts -l 75 | calc_motu 2.5.0 -k mOTU -g 3 -e | taxonomy: ref_mOTU_2.5.0 meta_mOTU_2.5.0
+# call: python mOTUs_v2/motus profile -s test1_single.fastq -n test11 -A
+#mOTUs2_clade	test11
+k__Bacteria	1.0000000000
+k__Bacteria|p__Proteobacteria	0.0783503519
+k__Bacteria|p__Firmicutes	0.6122416678
+k__Bacteria|p__Thermodesulfobacteria	0.0061668664
+k__Bacteria|p__Actinobacteria	0.2441684405
+...
+k__Bacteria|p__Firmicutes|c__Erysipelotrichia|o__Erysipelotrichales|f__Erysipelotrichaceae|g__Kandleria|s__Kandleria vitulina [ref_mOTU_v25_04327]	0.0763622813
+k__Bacteria|p__Thermodesulfobacteria|c__Thermodesulfobacteria|o__Thermodesulfobacteriales|f__Thermodesulfobacteriaceae|g__Thermodesulfobacterium|s__Thermodesulfobacterium commune [ref_mOTU_v25_05094]	0.0061668664
+k__Bacteria|p__Firmicutes|c__Firmicutes class incertae sedis|o__Firmicutes order incertae sedis|f__Firmicutes fam. incertae sedis|g__Firmicutes gen. incertae sedis|s__Firmicutes species incertae sedis [meta_mOTU_v25_13597]	0.1128345600
+```
