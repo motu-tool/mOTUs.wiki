@@ -161,7 +161,7 @@ Paenibacillus sp. [ref_mOTU_v2_5305]	0.0030541740
 With ```-A``` is possible to print all levels together. It produces the same result as calling ```-q``` at all 7 taxonomic levels.
 For example, the result of ```motus profile -s test1_single.fastq -n test11 -A``` is:
 ```
-# git tag version 2.5.0 |  motus version 2.5.0 | map_tax 2.5.0 | gene database: nr2.5.0 | calc_mgc 2.5.0 -y insert.scaled_counts -l 75 | calc_motu 2.5.0 -k mOTU -g 3 -e | taxonomy: ref_mOTU_2.5.0 meta_mOTU_2.5.0
+# git tag version 2.5.0 |  motus version 2.5.0 | map_tax 2.5.0 | gene database: nr2.5.0 | calc_mgc 2.5.0 -y insert.scaled_counts -l 75 | calc_motu 2.5.0 -k mOTU -g 3 -A | taxonomy: ref_mOTU_2.5.0 meta_mOTU_2.5.0
 # call: python mOTUs_v2/motus profile -s test1_single.fastq -n test11 -A
 #mOTUs2_clade	test11
 k__Bacteria	1.0000000000
