@@ -54,15 +54,15 @@ The ```-1``` at the end of the profile file represents the fraction of unmapped 
 species1   20%        species1   200     species1   20%
 species2   10%        species3   300     species3   30%
 species3   30%        species4   100     species4   10%
-species4   10%        -1         500     -1         50%
+species4   10%        -1         400     -1         40%
 species5   30%
 ```
 In the example the sample (True rel. ab.) contains 5 species, of which only 3 are represented in the mOTUs profiler. Despite this, the relative abundance of these species is correct since we are able to measure the -1 (or unmapped reads). If you would calculate the relative abundance without taking into account the -1, then you would get an over-estimation of the profiled species:
 ```
- True rel. ab.     mOTUs read counts     mOTUs rel. ab.
-species1   20%        species1   200     species1   40%
-species2   10%        species3   300     species3   60%
-species3   30%        species4   100     species4   20%
+ True rel. ab.     mOTUs read counts       mOTUs rel. ab.
+species1   20%        species1   200     species1   33.4%
+species2   10%        species3   300     species3     50%
+species3   30%        species4   100     species4   16.6%
 species4   10%
 species5   30%
 ```
