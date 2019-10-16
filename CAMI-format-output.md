@@ -1,0 +1,1 @@
+To print the result in CAMI format you need to use the -C option.
