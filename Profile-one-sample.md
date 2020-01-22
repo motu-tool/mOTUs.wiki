@@ -131,6 +131,9 @@ And profile providing this bam file as input:
 ```
 motus profile -i test1.bam
 ```
+
+Check also [issue#48](https://github.com/motu-tool/mOTUs_v2/issues/48) for some examples on how to check the produced bam file (useful also to analyze what happen to each read from the fastq file).
+
 If you want to run mOTUs with different parameters, you can save the intermediate bam file and provide it as input afterwards. Example:
 ```
 motu profile -s test1.fq -I test1.bam -l 40 -o result_l40.motus
