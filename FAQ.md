@@ -7,3 +7,23 @@ Note that the average read length of the reads in your sample is printed by the 
 ```
 You can also add `-g 1` to keep more reads (see [Increase precision or recall page](https://github.com/motu-tool/mOTUs_v2/wiki/Increase-precision-or-recall) for more information).  
 Another possibility is that you are profiling samples from a biome that is not covered by reference genomes and is also not covered by mOTUs. The biomes that we can currently profile with meta-mOTUs (unknown species) are oceans, human gut, human oral cavity, human vagina and human skin. If you have soil samples, mOTUs will be able to profile only the reference genomes, which will cover a small portion of all the species.
+
+### 2. What is the meaning of the -1 fraction?
+The ```-1``` at the end of the profile file represents the fraction of unmapped reads. This represents species that we know to be present in the sample, but we are not able to quantify. For almost all the analysis, it is better to remove this value, since it does not represent a single species/clade. The usefulness of the -1 comes out when we need to calculate relative abundances. See the following example:
+```
+ True rel. ab.     mOTUs read counts     mOTUs rel. ab.
+species1   20%        species1   200     species1   20%
+species2   10%        species3   300     species3   30%
+species3   30%        species4   100     species4   10%
+species4   10%        -1         400     -1         40%
+species5   30%
+```
+In the example the sample (True rel. ab.) contains 5 species, of which only 3 are represented in the mOTUs profiler. Despite this, the relative abundance of these species is correct since we are able to measure the -1 (or unmapped reads). If you would calculate the relative abundance without taking into account the -1, then you would get an over-estimation of the profiled species:
+```
+ True rel. ab.     mOTUs read counts       mOTUs rel. ab.
+species1   20%        species1   200     species1   33.4%
+species2   10%        species3   300     species3     50%
+species3   30%        species4   100     species4   16.6%
+species4   10%
+species5   30%
+```
