@@ -28,3 +28,22 @@ species4   10%
 species5   30%
 ```
 For your analysis (for example comparing healthy controls to disease samples), you will use `species1:20%; species2:30%; species3:10%` and remove the `-1` (but, after calculating the relative abundance).
+
+### 3. How many mOTUs read counts should I expect to have?
+The number of mOTUs count (run with the `-c` option) is proportional to the library size (the number of reads in the fastq files).
+There is a Pearson correlation of 0.88. Here is a plot of what to expect when using human fecal samples:
+
+<img align="left" src="https://www.embl.de/download/zeller/milanese/pic_github/n_read_info.png" width="500">
+
+Note that we counted all reads here, hence paired end reads (one in the forward fastq file and one in the reverse fastq file) are count as two reads.
+
+Number of mOTUs count expected:
+| Total number of reads (million) | Median mOTUs count |
+| ------------- | ------------- |
+| 5  | 600  |
+| 8  | 900  |
+| 15  | 1,900  |
+| 25  | 3,300  |
+| 35  | 5,500  |
+| 50  | 8,800  |
+| 100  | 13,000  |
