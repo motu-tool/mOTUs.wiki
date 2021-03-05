@@ -77,7 +77,7 @@ Result
 
 You can specify the output file with `-o`. The merged file looks like:
 ```
-# motus version 2.1.0 | merge 2.1.0 | info merged profiles: # git tag version 2.0.0 |  motus version 2.0.0 | map_tax 2.0.0 | gene database: nr2.0.0 | calc_mgc 2.0.0 -y insert.raw_counts -l 75 | calc_motu 2.0.0 -k mOTU -g 3 -c | taxonomy: ref_mOTU_2.0.0 meta_mOTU_2.0.0 
+# motus version 2.6.0 | merge 2.6.0 | info merged profiles: # git tag version 2.6.0 |  motus version 2.6.0 | map_tax 2.6.0 | gene database: nr2.6.0 | calc_mgc 2.6.0 -y insert.raw_counts -l 75 | calc_motu 2.6.0 -k mOTU -g 3 -c | taxonomy: ref_mOTU_2.6.0 meta_mOTU_2.6.0 
 # call: python mOTUs_v2/motus merge -i test/test1.motus,test/test2.motus
 #consensus_taxonomy	sample1	sample2
 Kandleria vitulina [ref_mOTU_v2_0001]	93	42
