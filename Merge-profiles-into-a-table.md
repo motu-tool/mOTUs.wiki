@@ -4,6 +4,7 @@ There are two ways to merge profiles:
 * providing a list of files
 * merging all files contained in a directory
 
+mOTUs 2.6 also release 11,164 profiles of public metagenomes and metatranscriptomes from 23 environments. The merge function allows the users to add also those profiles to their own data using the `-a` flag.
 
 Provide a list of files
 ----
@@ -33,6 +34,43 @@ You can merge all files contained in the directory with the `-d` option:
 ```
 motus merge -d results
 ```
+
+Merge with public profiles
+----
+
+You can merge your own profiles and append public profiles to it.
+
+For example if you are interested in adding all profiles from the `human` environment then simple use:
+
+```bash
+motus merge -d results -a human
+```
+
+Or if you want to add public profiles from `human` and `cattle`:
+
+```bash
+motus merge -d results -a human,cattle
+```
+
+Or simple adding all public profiles:
+
+
+```bash
+motus merge -d results -a all
+```
+
+
+A list of all environments covered in the public profiles can be retrieved by the help function:
+
+```bash
+motus merge
+...
+   -a STR[,STR]  Add public profiles from different environments. [all, air, bioreactor, bee, cat,
+		 cattle, chicken, dog, fish, freshwater, human,
+		 marine, mouse, pig, sheep, soil, termite, wastewater]
+...
+```
+
 
 Result
 ----
