@@ -11,11 +11,11 @@ Another possibility is that you are profiling samples from a biome that is not c
 ### 2. What is the meaning of the unassigned fraction?
 The ```unassigned``` at the end of the profile file represents the fraction of unmapped reads. This represents species that we know to be present in the sample, but we are not able to quantify. For almost all the analysis, it is better to remove this value, since it does not represent a single species/clade. The usefulness of the unassigned is shown when we need to calculate relative abundances. See the following example:
 ```
- True rel. ab.     mOTUs read counts     mOTUs rel. ab.
-species1   20%        species1   200     species1   20%
-species2   10%        species3   300     species3   30%
-species3   30%        species4   100     species4   10%
-species4   10%        unassigned         400     unassigned         40%
+ True rel. ab.      mOTUs read counts      mOTUs rel. ab.
+species1   20%        species1    200     species1    20%
+species2   10%        species3    300     species3    30%
+species3   30%        species4    100     species4    10%
+species4   10%        unassigned  400     unassigned  40%
 species5   30%
 ```
 In the example, the sample (True rel. ab.) contains 5 species, of which only 3 are represented in the mOTUs profiler. Despite this, the relative abundance of these species is correct since we are able to measure the unassigned (or unmapped reads). If you would calculate the relative abundance without taking into account the unassigned, then you would get an over-estimation of the profiled species:
