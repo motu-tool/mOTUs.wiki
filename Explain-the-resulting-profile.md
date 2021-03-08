@@ -15,7 +15,7 @@ unknown Bdellovibrio [meta_mOTU_v2_5307]	0.0000000000
 unknown Alphaproteobacteria [meta_mOTU_v2_5308]	0.0000031719
 ...
 unknown Clostridiales [meta_mOTU_v2_7800]	0.0000000000
--1	0.2307163722
+unassigned	0.2307163722
 ```
 
 You can easily remove the first two rows with:
@@ -46,18 +46,18 @@ Meta-mOTUs
 ----
 There are 2,494 meta-mOTUs, which represents species without a reference genome. These mOTUs are extracted from metagenomes from human associated biomes (oral cavity, vagina, skin and gut) and global oceans. The annotation is done through LCA and in most of the cases is not resolved at the species level. For example `unknown Alphaproteobacteria [meta_mOTU_v2_5308]` is a species that belongs to the class _Alphaproteobacteria_, for which the genome sequence is not available in NCBI.
 
--1
+Unassigned
 ----
-The ```-1``` at the end of the profile file represents the fraction of unmapped reads. This represents species that we know to be present in the sample, but we are not able to quantify. For almost all the analysis, it is better to remove this value, since it does not represent a single species/clade. The usefulness of the -1 comes out when we need to calculate relative abundances. See the following example:
+The ```unassigned``` at the end of the profile file represents the fraction of unmapped reads. This represents species that we know to be present in the sample, but we are not able to quantify. For almost all the analysis, it is better to remove this value, since it does not represent a single species/clade. The usefulness of the `unassigned` comes out when we need to calculate relative abundances. See the following example:
 ```
- True rel. ab.     mOTUs read counts     mOTUs rel. ab.
-species1   20%        species1   200     species1   20%
-species2   10%        species3   300     species3   30%
-species3   30%        species4   100     species4   10%
-species4   10%        -1         400     -1         40%
+ True rel. ab.      mOTUs read counts      mOTUs rel. ab.
+species1   20%        species1    200     species1    20%
+species2   10%        species3    300     species3    30%
+species3   30%        species4    100     species4    10%
+species4   10%        unassigned  400     unassigned  40%
 species5   30%
 ```
-In the example the sample (True rel. ab.) contains 5 species, of which only 3 are represented in the mOTUs profiler. Despite this, the relative abundance of these species is correct since we are able to measure the -1 (or unmapped reads). If you would calculate the relative abundance without taking into account the -1, then you would get an over-estimation of the profiled species:
+In the example the sample (True rel. ab.) contains 5 species, of which only 3 are represented in the mOTUs profiler. Despite this, the relative abundance of these species is correct since we are able to measure the `unassigned` (or unmapped reads). If you would calculate the relative abundance without taking into account the `unassigned`, then you would get an over-estimation of the profiled species:
 ```
  True rel. ab.     mOTUs read counts       mOTUs rel. ab.
 species1   20%        species1   200     species1   33.4%
