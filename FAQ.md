@@ -9,7 +9,7 @@ You can also add `-g 1` to keep more reads (see [Increase precision or recall pa
 Another possibility is that you are profiling samples from a biome that is not covered by reference genomes and is also not covered by mOTUs. The biomes that we can currently profile with meta-mOTUs (unknown species) are oceans, human gut, human oral cavity, human vagina and human skin. If you have soil samples, mOTUs will be able to profile only the reference genomes, which will cover a small portion of all the species.
 
 ### 2. What is the meaning of the unassigned fraction?
-The ```unassigned``` at the end of the profile file represents the fraction of unmapped reads. This represents species that we know to be present in the sample, but we are not able to quantify. For almost all the analysis, it is better to remove this value, since it does not represent a single species/clade. The usefulness of the unassigned is shown when we need to calculate relative abundances. See the following example:
+The ```unassigned``` at the end of the profile file represents the fraction of unmapped reads. This represents species that we know to be present in the sample, but we are not able to quantify individually; hence we group them together into an ```unassigned``` fraction. For almost all the analysis, it is better to remove this value, since it does not represent a single species/clade. The usefulness of the unassigned is shown when we need to calculate relative abundances. See the following example:
 ```
  True rel. ab.      mOTUs read counts      mOTUs rel. ab.
 species1   20%        species1    200     species1    20%
