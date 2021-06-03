@@ -54,3 +54,5 @@ You can download the mOTUs database from [this link](https://zenodo.org/record/4
 - `db_mOTU_taxonomy_meta-mOTUs.tsv`, the taxonomy for the meta-mOTUs, with a total of 8 columns: first column is the mOTUs ID and then the 7 levels (kingdom to species);
 - `db_mOTU_taxonomy_ref-mOTUs.tsv`, the taxonomy of the ref-mOTUs, with a total of 9 columns: first the specI ID (as in http://progenomes.embl.de/), second the ref-mOTUs ID and then the 7 levels (kingdom to species);
 - `db_mOTU_taxonomy_ref-mOTUs_short_names.tsv`, this is a file with 3 columns: ref-mOTUs ID, short name and full name. The full name corresponds to the last column of `db_mOTU_taxonomy_ref-mOTUs.tsv`. Since many of these names are really long, we created a shorter version (second column) which is the one printed by the profiler by default. If you use the `-u` command in mOTUs, you will print the full name for the species.
+
+Note that if you have already installed mOTUs, the database and the files are already present in your system.
