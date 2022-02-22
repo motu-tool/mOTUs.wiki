@@ -4,7 +4,6 @@ conda install -c bioconda motus
 ```
 
 Otherwise you can install using [pip](https://pypi.org/project/motu-profiler/):
-Installation with `pip`:
 ```bash
 # Download and install mOTUs
 pip install motu-profiler
