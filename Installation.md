@@ -1,3 +1,30 @@
+We suggest to install mOTUs through [conda](https://anaconda.org/bioconda/motus):
+```bash
+conda install -c bioconda motus
+```
+
+Otherwise you can install using [pip](https://pypi.org/project/motu-profiler/):
+Installation with `pip`:
+```bash
+# Download and install mOTUs
+pip install motu-profiler
+# Download the mOTUs database
+motus downloadDB
+```
+
+where you have to install the depndecies on your own. For example you could create a conda enviroment:
+```bash
+conda env create -f env/mOTUs_v2.yaml
+source activate mOTUs_v2
+```
+
+You can test that motus is intalled correctly with:
+```
+motus profile --test
+```
+
+## Install from GitHub
+
 Clone the motus repository:
 ```bash
 git clone https://github.com/motu-tool/mOTUs_v2.git
