@@ -5,7 +5,7 @@ Given a long read fasta file (let's say `long_reads.fasta`), you need to first r
 motus prep_long -i long_reads.fasta -o converted_long_reads.fasta.gz
 ```
 
-to split the long reads into shorter reads that can be profiled by mOTUs with:
+to split the long reads into shorter reads that can be profiled by a default mOTUs `profile` call like:
 ```
 motus profile -s converted_long_reads.fasta.gz
 ```
