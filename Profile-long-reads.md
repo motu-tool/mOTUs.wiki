@@ -1,4 +1,4 @@
-Since mOTUs 3.0.3 is possible to profile long reads with mOTUs.
+Since mOTUs 3.0.3 it is possible to profile long reads with mOTUs.
 
 Given a long read fasta file (let's say `long_reads.fasta`), you need to first run:
 ```
