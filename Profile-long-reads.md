@@ -72,7 +72,7 @@ wget https://sunagawalab.ethz.ch/share/MOTUS_DATA/motus_3.0.3/motus_long_reads/H
 Explore the result:
 
 ```
-# Get abundances starting for genus level
+# Get abundances for genus level
 grep "g__" HiFi-ATCC-MSA-1003.motus | grep -v "s__"
 
 
@@ -91,7 +91,7 @@ k__Bacteria|p__Deinococcus-Thermus|c__Deinococci|o__Deinococcales|f__Deinococcac
 k__Bacteria|p__Actinobacteria|c__Actinobacteria|o__Propionibacteriales|f__Propionibacteriaceae|g__Cutibacterium	0.0035726154
 k__Bacteria|p__Bacteroidetes|c__Bacteroidia|o__Bacteroidales|f__Porphyromonadaceae|g__Porphyromonas	0.1891746967
 
-# Get abundances starting for genus level
+# Get abundances starting for mOTU/species level
 grep "s__" HiFi-ATCC-MSA-1003.motus
 
 k__Bacteria|p__Proteobacteria|c__Gammaproteobacteria|o__Enterobacterales|f__Enterobacteriaceae|g__Escherichia|s__Escherichia coli [ref_mOTU_v3_00095]	0.1690642823
