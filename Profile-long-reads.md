@@ -42,13 +42,17 @@ conda create -n motus303 python>=3.6.5 pip bwa>=0.7.17 samtools>=1.6
 
 You can try to run mOTUs on a mock community. To download the long reads use the following command:
 ```
-wget ftp://ftp.sra.ebi.ac.uk/vol1/fastq/SRR932/000/SRR9328980/SRR9328980_subreads.fastq.gz
+# This is a subset of the SRR9328980 dataset
+wget https://sunagawalab.ethz.ch/share/MOTUS_DATA/motus_3.0.3/motus_long_reads/HiFi-ATCC-MSA-1003.250k.fastq.gz
 ```
 
 We first prepare the long read to run on mOTUs with:
 ```
-motus prep_long -i SRR9328980_subreads.fastq.gz -o HiFi-ATCC-MSA-1003.fastq -no_gz
-gzip HiFi-ATCC-MSA-1003.fastq # or "pigz -p 32 HiFi-ATCC-MSA-1003.fastq" if pigz is installed
+motus prep_long -i HiFi-ATCC-MSA-1003.250k.fastq.gz -o HiFi-ATCC-MSA-1003.250k.short.fastq -no_gz
+gzip HiFi-ATCC-MSA-1003.250k.short.fastq # or "pigz -p 32 HiFi-ATCC-MSA-1003.250k.short.fastq" if pigz is installed
+
+# Or download the prepared result produced by the command:
+wget https://sunagawalab.ethz.ch/share/MOTUS_DATA/motus_3.0.3/motus_long_reads/HiFi-ATCC-MSA-1003.250k.short.fastq.gz
 ```
 
 Note: We compress the file manually due to performance issues with the python `gzip` module.
@@ -59,14 +63,18 @@ Run mOTUs with:
 ```
 # We use -A to be consistent with the report shown below. -A doesn't change the profile, just the report type
 # -t defines the number of threads
-motus profile -A -s HiFi-ATCC-MSA-1003.fastq.gz -o HiFi-ATCC-MSA-1003.motus -t 32 -n HiFi-ATCC-MSA-1003
+motus profile -A -s HiFi-ATCC-MSA-1003.250k.short.fastq.gz -o HiFi-ATCC-MSA-1003.motus -t 32
+
+# Or download the prepared result produced by the command:
+wget https://sunagawalab.ethz.ch/share/MOTUS_DATA/motus_3.0.3/motus_long_reads/HiFi-ATCC-MSA-1003.motus
 ```
 
 Explore the result:
 
 ```
-# Get abundances starting from genus level
-grep "g__" HiFi-ATCC-MSA-1003.motus
+# Get abundances starting for genus level
+grep "g__" HiFi-ATCC-MSA-1003.motus | grep -v "s__"
+
 
 k__Bacteria|p__Proteobacteria|c__Gammaproteobacteria|o__Pseudomonadales|f__Pseudomonadaceae|g__Pseudomonas	0.0256625687
 k__Bacteria|p__Proteobacteria|c__Gammaproteobacteria|o__Pseudomonadales|f__Moraxellaceae|g__Acinetobacter	0.0041047739
@@ -82,6 +90,10 @@ k__Bacteria|p__Firmicutes|c__Bacilli|o__Lactobacillales|f__Lactobacillaceae|g__L
 k__Bacteria|p__Deinococcus-Thermus|c__Deinococci|o__Deinococcales|f__Deinococcaceae|g__Deinococcus	0.0013104470
 k__Bacteria|p__Actinobacteria|c__Actinobacteria|o__Propionibacteriales|f__Propionibacteriaceae|g__Cutibacterium	0.0035726154
 k__Bacteria|p__Bacteroidetes|c__Bacteroidia|o__Bacteroidales|f__Porphyromonadaceae|g__Porphyromonas	0.1891746967
+
+# Get abundances starting for genus level
+grep "s__" HiFi-ATCC-MSA-1003.motus
+
 k__Bacteria|p__Proteobacteria|c__Gammaproteobacteria|o__Enterobacterales|f__Enterobacteriaceae|g__Escherichia|s__Escherichia coli [ref_mOTU_v3_00095]	0.1690642823
 k__Bacteria|p__Proteobacteria|c__Gammaproteobacteria|o__Pseudomonadales|f__Pseudomonadaceae|g__Pseudomonas|s__Pseudomonas aeruginosa [ref_mOTU_v3_00201]	0.0256625687
 k__Bacteria|p__Proteobacteria|c__Gammaproteobacteria|o__Pseudomonadales|f__Moraxellaceae|g__Acinetobacter|s__Acinetobacter baumannii [ref_mOTU_v3_00259]	0.0041047739
