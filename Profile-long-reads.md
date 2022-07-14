@@ -24,7 +24,7 @@ Note that you have to install the following dependencies manually:
 * [bwa](https://github.com/lh3/bwa) >=0.7.17
 * [SAMtools](http://www.htslib.org/download/) >=1.6
 
-Or you can install through conda directly or creating an environment like:
+For example using conda directly, or creating an environment through conda, like:
 ```
 conda create -n motus303 python>=3.6.5 pip bwa>=0.7.17 samtools>=1.6
 ```
