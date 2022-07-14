@@ -63,7 +63,7 @@ Run mOTUs with:
 ```
 # We use -A to be consistent with the report shown below. -A doesn't change the profile, just the report type
 # -t defines the number of threads
-motus profile -y base.coverage -A -s HiFi-ATCC-MSA-1003.250k.short.fastq.gz -o HiFi-ATCC-MSA-1003.motus -t 32
+motus profile -A -s HiFi-ATCC-MSA-1003.250k.short.fastq.gz -o HiFi-ATCC-MSA-1003.motus -t 32
 
 # Or download the prepared result produced by the command:
 wget https://sunagawalab.ethz.ch/share/MOTUS_DATA/motus_3.0.3/motus_long_reads/HiFi-ATCC-MSA-1003.motus
