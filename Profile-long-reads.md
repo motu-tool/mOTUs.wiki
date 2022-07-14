@@ -34,9 +34,9 @@ Note that you have to install the following dependencies manually:
 
 You can try to run mOTUs on a mock community. To download the long reads use the following command:
 ```
-# This is a subset of the SRR9328980 dataset
 wget https://sunagawalab.ethz.ch/share/MOTUS_DATA/motus_3.0.3/motus_long_reads/HiFi-ATCC-MSA-1003.250k.fastq.gz
 ```
+**Note:** This dataset represents the bigger dataset `SRR9328980` which was subsampled to 10% of the original number of reads.
 
 We first prepare the long read to run on mOTUs with:
 ```
