@@ -18,7 +18,7 @@ Note that the command `prep_long` works on both fasta and fastq files, as well a
 
 ## How to install mOTUs
 
-The lastest version of mOTUs (3.0.3) is not on conda yet (we are working on it!). It can be installed via `pip` if the general mOTUs dependencies are installed before:
+The latest version of mOTUs (3.0.3) can not be installed via conda yet (we are working on it!). It can be installed via `pip` if the general mOTUs dependencies are installed before:
 ```
 python -m pip install motu-profiler
 ```
