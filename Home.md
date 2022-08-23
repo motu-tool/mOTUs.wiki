@@ -12,7 +12,8 @@ Taxonomy profiling of metagenomes and metatranscriptomes
 5. [Increase precision or recall](https://github.com/motu-tool/mOTUs_v2/wiki/Increase-precision-or-recall);
 6. [Profile long reads](https://github.com/motu-tool/mOTUs_v2/wiki/Profile-long-reads);
 7. [Advance usage](https://github.com/motu-tool/mOTUs_v2/wiki/Advance-usage);
-8. [FAQ](https://github.com/motu-tool/mOTUs_v2/wiki/FAQ).
+8. [Extend the mOTUs database](https://github.com/motu-tool/mOTUs_v2/wiki/Extend-the-mOTUs-database);
+9. [FAQ](https://github.com/motu-tool/mOTUs_v2/wiki/FAQ).
 
 
 
