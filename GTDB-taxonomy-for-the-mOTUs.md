@@ -103,3 +103,18 @@ Where at species level we have 3 `s__Bacteroides vulgatus` and 2 `s__Bacteroides
 d__Bacteria;p__Bacteroidota;c__Bacteroidia;o__Bacteroidales;f__Bacteroidaceae;g__Bacteroides;Incongruent [g__Bacteroides]
 ```
 
+Note: when a level is ingongruent, all levels underneath are set to incongruent. If we don't do this we can have a situation where from phylum to level it is incongruent and at species level it is inconguent (if some annotations are NA at species level). Example, of a mOTUs with two genomes:
+```
+{'d__Bacteria': 2}
+{'p__Bacteroidota': 1, 'p__Riflebacteria': 1}
+{'c__Bacteroidia': 1, 'c__Ozemobacteria': 1}
+{'o__Bacteroidales': 1, 'o__Ozemobacterales': 1}
+{'f__Bacteroidaceae': 1, 'f__Ozemobacteraceae': 1}
+{'g__Prevotella': 1, 'g__RUG334': 1}
+{'NA': 1, 's__RUG334': 1}
+```
+
+One of the two genomes is not annotated at species level, hence `s__RUG334` would have a 100% agreement and it would not be "Incongruent" like the genus level. But we prevent this, hence the mOTUs annotation is:
+```
+ext_mOTU_v3_22969	d__Bacteria	Incongruent [d__Bacteria]	Incongruent [d__Bacteria]	Incongruent [d__Bacteria]	Incongruent [d__Bacteria]	Incongruent [d__Bacteria]	Incongruent [d__Bacteria]
+```
