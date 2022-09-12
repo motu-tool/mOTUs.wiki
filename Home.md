@@ -13,7 +13,7 @@ Taxonomy profiling of metagenomes and metatranscriptomes
 6. [Profile long reads](https://github.com/motu-tool/mOTUs_v2/wiki/Profile-long-reads);
 7. [Advance usage](https://github.com/motu-tool/mOTUs_v2/wiki/Advance-usage);
 8. [Extend the mOTUs database](https://github.com/motu-tool/mOTUs_v2/wiki/Extend-the-mOTUs-database);
-9. [GTDB taxonomy for the mOTUs](https://github.com/motu-tool/mOTUs_v2/wiki/GTDB-taxonomy-for-the-mOTUs)
+9. [GTDB taxonomy for the mOTUs](https://github.com/motu-tool/mOTUs_v2/wiki/GTDB-taxonomy-for-the-mOTUs);
 10. [FAQ](https://github.com/motu-tool/mOTUs_v2/wiki/FAQ).
 
 
