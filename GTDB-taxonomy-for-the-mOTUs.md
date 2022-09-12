@@ -1,4 +1,4 @@
-We annotated all genomes used for mOTUs with GTDB-Tk. We then merge the annotation of the genomes at the mOTUs level (which represent clusters of genomes).
+We annotated all genomes used for mOTUs with GTDB-Tk. We then merge the annotation of the genomes at the mOTUs level, which represent clusters of genomes (see below for details).
 
 Here is the taxonomy:
 
