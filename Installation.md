@@ -13,8 +13,8 @@ motus downloadDB
 
 where you have to install the depndecies on your own. For example you could create a conda enviroment:
 ```bash
-conda env create -f env/mOTUs_v2.yaml
-source activate mOTUs_v2
+conda env create -f env/mOTUs_env.yaml
+source activate mOTUs_env
 ```
 
 You can test that motus is intalled correctly with:
