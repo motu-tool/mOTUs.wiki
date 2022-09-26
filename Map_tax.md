@@ -39,4 +39,4 @@ example to produce a bam file:
 ```
 motus map_tax -s sample.fq -b > sample.bam
 ```
-  * **-l**, minimum length of alignment for the reads (number of nucleotides). Default value is 45.
+  * **-l**, minimum length of alignment for the reads (number of nucleotides). Default value is 75.
