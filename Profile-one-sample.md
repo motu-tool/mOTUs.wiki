@@ -14,12 +14,12 @@ Content of this page:
 
 Specify fastq input files
 ----
-As fastq input is possible to provide paired end reads:
+In the fastq format, it is possible to provide paired end reads:
 ```
 motus profile -f forward_reads.fastq -r reverse_reads.fastq
 ```
 
-as well as single reads that comes from quality filtering:
+as well as single reads that come from quality filtering:
 ```
 motus profile -f forward_reads.fq -r reverse_reads.fq -s single_reads.fq
 ```
@@ -39,7 +39,7 @@ Specify the name of the sample
 You can specify the name of the sample with the `-n` option.
 Example:
 ```
-motus profile -s ERS199259_filetered.fq.gz -n ERS199259
+motus profile -s ERS199259_filtered.fq.gz -n ERS199259
 ```
 In the resulting profile, the third header will be:
 ```
@@ -52,10 +52,10 @@ If you do not specify the name, then the third header will be:
 ```
 Note that the name that is specified with `-n` will be used in the [merge](https://github.com/motu-tool/mOTUs_v2/wiki/Merge-profiles-into-a-table) function of motus.
 
-If you do not specify the names, and merge samples, then it will not be possible to understand which column correspond to which sample. Example:
+If you do not specify the names, and merge samples, then it will not be possible to understand which column corresponds to which sample. Example:
 ```
-motus profile -s ERS199259_filetered.fq.gz -o ERS199259.motus
-motus profile -s SRS190579_filetered.fq.gz -o SRS190579.motus
+motus profile -s ERS199259_filtered.fq.gz -o ERS199259.motus
+motus profile -s SRS190579_filtered.fq.gz -o SRS190579.motus
 
 motus merge -i ERS199259.motus,SRS190579.motus
 
@@ -69,14 +69,9 @@ Number of threads
 ----
 You can specify the number of threads that you want to use with the `-t` option. Example:
 ```
-motus profile -s ERS199259_filetered.fq.gz -t 4
+motus profile -s ERS199259_filtered.fq.gz -t 4
 ```
 We suggest to use 4 or 8 threads, note that the time needed for profiling is not scaling linearly with the number of threads. 
-
-![thread_graph](https://www.embl.de/download/zeller/milanese/pic_github/threads3.png)
-
-
-
 
 
 Use of stderr and stdout
@@ -114,7 +109,7 @@ It is possible to save the profile with the `-o` option. Example:
 ```
 motus profile -s test1.fastq -o ~/Desktop/result.motus
 ```
-is equivalent to:
+which is equivalent to:
 ```
 motus profile -s test1.fastq > ~/Desktop/result.motus
 ```
@@ -140,7 +135,7 @@ motu profile -s test1.fq -I test1.bam -l 40 -o result_l40.motus
 motu profile -i test1.bam -l 70 -o result_l70.motus
 motu profile -i test1.bam -l 100 -o result_l100.motus
 ```
-Here we ran mOTUs with three different read length filters (40, 70 and 100). The first line takes 40 mins, while the last two take 5 mins each (this is due to the fact that running bwa takes 80% of the total computation time).
+Here, we ran mOTUs with three different read length filters (40, 70 and 100). The first line takes 40 mins, while the last two take 5 mins each (this is due to the fact that running bwa takes 80% of the total computation time).
 Note that the filtered reads saved in the first line are filtered for `-l 40`, hence it's possible to then filter for `-l 70`. It is not possible to do the contrary: if you filter out the reads shorter than 70, then you miss the reads with a mapping length in between 40 and 70. 
 
 In a similar manner, it is possible to save the marker gene cluster (MGC) counts with `-M` and load them with `-m`.
